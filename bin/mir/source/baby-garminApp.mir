@@ -1,0 +1,66 @@
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Application,1,13,24]; ]
+using Toybox.Application;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 4; @symbol_classdef = [baby_garminApp,4,6,20]; @symbol_extends<0> = [Application,4,29,40]; @symbol_extends<1> = [AppBase,4,41,48]; ]
+class baby_garminApp extends Application.AppBase {
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 6; @symbol_functiondef = [initialize,6,13,23]; ]
+    function initialize() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_6_26_8_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc" 7 8 ]
+        symbol [ AppBase %tmp.2 7 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 7 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_6_26_8_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 10; @symbol_functiondef = [getInitialView,10,13,27]; ]
+    function getInitialView() {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_10_30_12_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc" 11 8 ]
+        %tmp.1 = newa 1;
+        symbol [ baby_garminView %tmp.5 11 21 36 ];
+        %tmp.5 = getv ? :baby_garminView;
+        %tmp.2 = newc %tmp.5 ();
+        %tmp.6 = dup %tmp.1;
+        %tmp.7 = aputv %tmp.6 0 %tmp.2;
+        ret %tmp.7;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_10_30_12_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 14; @symbol_functiondef = [onSettingsChanged,14,13,30]; ]
+    function onSettingsChanged() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_14_41_16_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc" 15 8 ]
+        symbol [ WatchUi %tmp.1 15 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.2 15 16 29 ];
+        %tmp.2 = getv function %tmp.1 :requestUpdate;
+        invoke %tmp.1 %tmp.2();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_14_41_16_4_stop:
+    }
+}
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 19; @symbol_functiondef = [getApp,19,9,15]; @symbol_return<0> = [baby_garminApp,19,21,35]; ]
+function getApp() as baby_garminApp {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_19_36_21_0_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc" 20 4 ]
+    symbol [ Application %tmp.1 20 11 22 ];
+    %tmp.1 = getm $.Toybox.Application;
+    symbol [ getApp %tmp.2 20 23 29 ];
+    %tmp.2 = getv function %tmp.1 :getApp;
+    %tmp.3 = invoke %tmp.1 %tmp.2();
+    %tmp.4 = as %tmp.3 baby_garminApp;
+    symbol [ baby_garminApp %tmp.4 20 35 49 ];
+    ret %tmp.4;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminApp_mc_19_36_21_0_stop:
+}
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminApp.mc"; @line = 1; ]
+<init> {
+}

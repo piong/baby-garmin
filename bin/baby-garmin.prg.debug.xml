@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="1" lineNum="19" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="1" lineNum="20" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="2" lineNum="6" parent="globals/Background" pc="268435486" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\bin\\gen\\006-B3889-00\\source\\Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435505" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="4" lineNum="9" parent="globals/baby_garminView" pc="268435529" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="4" lineNum="10" parent="globals/baby_garminView" pc="268435547" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="4" lineNum="11" parent="globals/baby_garminView" pc="268435561" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="5" lineNum="4" parent="globals/baby_garminApp" pc="268435576" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\PiskelAnimations.mc" id="6" lineNum="4" parent="globals/PiskelAnimations" pc="268435595" symbol="getDefinitions"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\PiskelAnimations.mc" id="6" lineNum="5" parent="globals/PiskelAnimations" pc="268435597" symbol="getDefinitions"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="8" lineNum="8" parent="globals/Background" pc="268438232" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="8" lineNum="9" parent="globals/Background" pc="268438236" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="8" lineNum="13" parent="globals/Background" pc="268438257" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="9" lineNum="16" parent="globals/Background" pc="268438278" symbol="draw"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="9" lineNum="18" parent="globals/Background" pc="268438280" symbol="draw"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminBackground.mc" id="9" lineNum="19" parent="globals/Background" pc="268438322" symbol="draw"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="10" lineNum="172" parent="globals/baby_garminView" pc="268438335" symbol="_onRefreshDriverDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="10" lineNum="173" parent="globals/baby_garminView" pc="268438337" symbol="_onRefreshDriverDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="10" lineNum="174" parent="globals/baby_garminView" pc="268438347" symbol="_onRefreshDriverDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="10" lineNum="175" parent="globals/baby_garminView" pc="268438369" symbol="_onRefreshDriverDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="10" lineNum="176" parent="globals/baby_garminView" pc="268438381" symbol="_onRefreshDriverDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="11" lineNum="95" parent="globals/baby_garminView" pc="268438401" symbol="onKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="11" lineNum="96" parent="globals/baby_garminView" pc="268438403" symbol="onKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="12" lineNum="211" parent="globals/baby_garminView" pc="268438417" symbol="_triggerModeLabel"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="12" lineNum="212" parent="globals/baby_garminView" pc="268438419" symbol="_triggerModeLabel"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="13" lineNum="101" parent="globals/baby_garminView" pc="268438425" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="13" lineNum="102" parent="globals/baby_garminView" pc="268438427" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="14" lineNum="109" parent="globals/baby_garminView" pc="268438445" symbol="onShow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="14" lineNum="110" parent="globals/baby_garminView" pc="268438447" symbol="onShow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="127" parent="globals/baby_garminView" pc="268438460" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="128" parent="globals/baby_garminView" pc="268438464" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="129" parent="globals/baby_garminView" pc="268438490" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="132" parent="globals/baby_garminView" pc="268438494" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="133" parent="globals/baby_garminView" pc="268438509" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="134" parent="globals/baby_garminView" pc="268438528" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="135" parent="globals/baby_garminView" pc="268438538" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="136" parent="globals/baby_garminView" pc="268438560" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="138" parent="globals/baby_garminView" pc="268438579" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="139" parent="globals/baby_garminView" pc="268438595" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="140" parent="globals/baby_garminView" pc="268438608" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="141" parent="globals/baby_garminView" pc="268438630" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="142" parent="globals/baby_garminView" pc="268438643" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="143" parent="globals/baby_garminView" pc="268438656" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="144" parent="globals/baby_garminView" pc="268438666" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="147" parent="globals/baby_garminView" pc="268438689" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="15" lineNum="148" parent="globals/baby_garminView" pc="268438701" symbol="_startAnimationNow"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="215" parent="globals/baby_garminView" pc="268438718" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="216" parent="globals/baby_garminView" pc="268438722" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="217" parent="globals/baby_garminView" pc="268438741" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="218" parent="globals/baby_garminView" pc="268438765" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="219" parent="globals/baby_garminView" pc="268438772" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="220" parent="globals/baby_garminView" pc="268438782" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="221" parent="globals/baby_garminView" pc="268438790" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="223" parent="globals/baby_garminView" pc="268438797" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="224" parent="globals/baby_garminView" pc="268438821" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="16" lineNum="227" parent="globals/baby_garminView" pc="268438866" symbol="_loadAnimations"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="17" lineNum="80" parent="globals/baby_garminView" pc="268438956" symbol="triggerFromKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="17" lineNum="81" parent="globals/baby_garminView" pc="268438958" symbol="triggerFromKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="17" lineNum="89" parent="globals/baby_garminView" pc="268439024" symbol="triggerFromKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="17" lineNum="90" parent="globals/baby_garminView" pc="268439060" symbol="triggerFromKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="17" lineNum="92" parent="globals/baby_garminView" pc="268439066" symbol="triggerFromKey"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="236" parent="globals/baby_garminView" pc="268439069" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="237" parent="globals/baby_garminView" pc="268439073" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="238" parent="globals/baby_garminView" pc="268439099" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="241" parent="globals/baby_garminView" pc="268439108" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="242" parent="globals/baby_garminView" pc="268439163" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="244" parent="globals/baby_garminView" pc="268439178" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="245" parent="globals/baby_garminView" pc="268439197" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="247" parent="globals/baby_garminView" pc="268439216" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="248" parent="globals/baby_garminView" pc="268439230" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="249" parent="globals/baby_garminView" pc="268439285" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="251" parent="globals/baby_garminView" pc="268439300" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="252" parent="globals/baby_garminView" pc="268439319" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="18" lineNum="255" parent="globals/baby_garminView" pc="268439341" symbol="_pickAnimationIndex"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="19" lineNum="156" parent="globals/baby_garminView" pc="268439344" symbol="_ensureRefreshDriver"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="19" lineNum="157" parent="globals/baby_garminView" pc="268439346" symbol="_ensureRefreshDriver"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="19" lineNum="158" parent="globals/baby_garminView" pc="268439357" symbol="_ensureRefreshDriver"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="19" lineNum="160" parent="globals/baby_garminView" pc="268439361" symbol="_ensureRefreshDriver"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="19" lineNum="161" parent="globals/baby_garminView" pc="268439371" symbol="_ensureRefreshDriver"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="20" lineNum="151" parent="globals/baby_garminView" pc="268439431" symbol="_stopAnimation"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="20" lineNum="152" parent="globals/baby_garminView" pc="268439433" symbol="_stopAnimation"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="20" lineNum="153" parent="globals/baby_garminView" pc="268439443" symbol="_stopAnimation"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="180" parent="globals/baby_garminView" pc="268439460" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="181" parent="globals/baby_garminView" pc="268439464" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="182" parent="globals/baby_garminView" pc="268439488" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="185" parent="globals/baby_garminView" pc="268439492" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="186" parent="globals/baby_garminView" pc="268439508" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="187" parent="globals/baby_garminView" pc="268439530" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="188" parent="globals/baby_garminView" pc="268439556" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="190" parent="globals/baby_garminView" pc="268439584" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="191" parent="globals/baby_garminView" pc="268439592" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="192" parent="globals/baby_garminView" pc="268439603" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="194" parent="globals/baby_garminView" pc="268439623" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="196" parent="globals/baby_garminView" pc="268439635" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="199" parent="globals/baby_garminView" pc="268439639" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="21" lineNum="200" parent="globals/baby_garminView" pc="268439661" symbol="_syncAnimationToTime"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="258" parent="globals/baby_garminView" pc="268439699" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="259" parent="globals/baby_garminView" pc="268439703" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="260" parent="globals/baby_garminView" pc="268439717" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="261" parent="globals/baby_garminView" pc="268439747" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="265" parent="globals/baby_garminView" pc="268439780" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="266" parent="globals/baby_garminView" pc="268439816" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="267" parent="globals/baby_garminView" pc="268439842" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="268" parent="globals/baby_garminView" pc="268439855" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="269" parent="globals/baby_garminView" pc="268439877" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="22" lineNum="271" parent="globals/baby_garminView" pc="268439903" symbol="_refillAnimationBag"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="23" lineNum="105" parent="globals/baby_garminView" pc="268439917" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="23" lineNum="106" parent="globals/baby_garminView" pc="268439919" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="113" parent="globals/baby_garminView" pc="268439932" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="114" parent="globals/baby_garminView" pc="268439934" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="115" parent="globals/baby_garminView" pc="268439944" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="116" parent="globals/baby_garminView" pc="268439957" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="118" parent="globals/baby_garminView" pc="268439978" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="24" lineNum="119" parent="globals/baby_garminView" pc="268440012" symbol="_scheduleAnimationStart"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="25" lineNum="122" parent="globals/baby_garminView" pc="268440054" symbol="_onStartDelayDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="25" lineNum="123" parent="globals/baby_garminView" pc="268440056" symbol="_onStartDelayDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="25" lineNum="124" parent="globals/baby_garminView" pc="268440065" symbol="_onStartDelayDone"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="26" lineNum="35" parent="globals/baby_garminView" pc="268440086" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="26" lineNum="36" parent="globals/baby_garminView" pc="268440088" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="26" lineNum="37" parent="globals/baby_garminView" pc="268440106" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="27" lineNum="203" parent="globals/baby_garminView" pc="268440119" symbol="_getFrameCount"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="27" lineNum="204" parent="globals/baby_garminView" pc="268440123" symbol="_getFrameCount"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="27" lineNum="205" parent="globals/baby_garminView" pc="268440135" symbol="_getFrameCount"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="27" lineNum="207" parent="globals/baby_garminView" pc="268440144" symbol="_getFrameCount"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="27" lineNum="208" parent="globals/baby_garminView" pc="268440160" symbol="_getFrameCount"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="42" parent="globals/baby_garminView" pc="268440172" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="43" parent="globals/baby_garminView" pc="268440176" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="44" parent="globals/baby_garminView" pc="268440198" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="46" parent="globals/baby_garminView" pc="268440210" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="47" parent="globals/baby_garminView" pc="268440227" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="48" parent="globals/baby_garminView" pc="268440251" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="49" parent="globals/baby_garminView" pc="268440339" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="50" parent="globals/baby_garminView" pc="268440361" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="52" parent="globals/baby_garminView" pc="268440395" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="54" parent="globals/baby_garminView" pc="268440407" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="55" parent="globals/baby_garminView" pc="268440431" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="56" parent="globals/baby_garminView" pc="268440447" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="57" parent="globals/baby_garminView" pc="268440460" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="58" parent="globals/baby_garminView" pc="268440497" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="59" parent="globals/baby_garminView" pc="268440522" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="62" parent="globals/baby_garminView" pc="268440543" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="63" parent="globals/baby_garminView" pc="268440548" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="64" parent="globals/baby_garminView" pc="268440603" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="65" parent="globals/baby_garminView" pc="268440649" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="66" parent="globals/baby_garminView" pc="268440665" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="67" parent="globals/baby_garminView" pc="268440684" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="68" parent="globals/baby_garminView" pc="268440702" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="69" parent="globals/baby_garminView" pc="268440724" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="70" parent="globals/baby_garminView" pc="268440737" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="71" parent="globals/baby_garminView" pc="268440750" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="72" parent="globals/baby_garminView" pc="268440763" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="73" parent="globals/baby_garminView" pc="268440806" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="74" parent="globals/baby_garminView" pc="268440849" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminView.mc" id="28" lineNum="75" parent="globals/baby_garminView" pc="268440892" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="29" lineNum="14" parent="globals/baby_garminApp" pc="268440939" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="29" lineNum="15" parent="globals/baby_garminApp" pc="268440941" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="30" lineNum="10" parent="globals/baby_garminApp" pc="268440958" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="30" lineNum="11" parent="globals/baby_garminApp" pc="268440960" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="31" lineNum="6" parent="globals/baby_garminApp" pc="268440997" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\source\\baby-garminApp.mc" id="31" lineNum="7" parent="globals/baby_garminApp" pc="268440999" symbol="initialize"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\bin\\gen\\006-B3889-00\\source\\Rez.mcgen" id="32" lineNum="85" parent="globals/Rez/Layouts" pc="268441018" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\bin\\gen\\006-B3889-00\\source\\Rez.mcgen" id="32" lineNum="86" parent="globals/Rez/Layouts" pc="268441030" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\bin\\gen\\006-B3889-00\\source\\Rez.mcgen" id="32" lineNum="88" parent="globals/Rez/Layouts" pc="268441058" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\onegi\\Dropbox\\Other\\Garmin Watchface\\baby-garmin\\bin\\gen\\006-B3889-00\\source\\Rez.mcgen" id="32" lineNum="90" parent="globals/Rez/Layouts" pc="268441211" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="42" method="true" symbol="_triggerModeLabel"/>
+        <entry field="true" id="13" symbol="_activeAnimationName"/>
+        <entry id="21" method="true" symbol="_ensureRefreshDriver"/>
+        <entry field="true" id="18" symbol="_autoLoop"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="14" symbol="_animDriver"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry field="true" id="123" symbol="ColorRed"/>
+        <entry field="true" id="126" symbol="MilitaryFormatTitle"/>
+        <entry field="true" id="67" symbol="DogF10"/>
+        <entry field="true" id="66" symbol="DogF09"/>
+        <entry field="true" id="65" symbol="DogF08"/>
+        <entry field="true" id="64" symbol="DogF07"/>
+        <entry field="true" id="63" symbol="DogF06"/>
+        <entry field="true" id="62" symbol="DogF05"/>
+        <entry field="true" id="61" symbol="DogF04"/>
+        <entry field="true" id="60" symbol="DogF03"/>
+        <entry field="true" id="59" symbol="DogF02"/>
+        <entry field="true" id="58" symbol="DogF01"/>
+        <entry field="true" id="35" symbol="_refreshDriverActive"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="120" symbol="ColorBlue"/>
+        <entry field="true" id="16" symbol="_animationBag"/>
+        <entry field="true" id="31" symbol="_pendingTrigger"/>
+        <entry id="130" symbol="cycles"/>
+        <entry field="true" id="117" symbol="AppName"/>
+        <entry field="true" id="15" symbol="_animStartMs"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="32" symbol="trigger"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry field="true" id="57" symbol="CatF14"/>
+        <entry field="true" id="56" symbol="CatF13"/>
+        <entry field="true" id="55" symbol="CatF12"/>
+        <entry field="true" id="54" symbol="CatF11"/>
+        <entry field="true" id="53" symbol="CatF10"/>
+        <entry field="true" id="52" symbol="CatF09"/>
+        <entry field="true" id="51" symbol="CatF08"/>
+        <entry field="true" id="50" symbol="CatF07"/>
+        <entry field="true" id="49" symbol="CatF06"/>
+        <entry field="true" id="48" symbol="CatF05"/>
+        <entry field="true" id="47" symbol="CatF04"/>
+        <entry field="true" id="46" symbol="CatF03"/>
+        <entry field="true" id="45" symbol="CatF02"/>
+        <entry field="true" id="44" symbol="CatF01"/>
+        <entry id="3" module="true" symbol="globals/Rez"/>
+        <entry id="34" method="true" symbol="_refillAnimationBag"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="7" object="true" symbol="PiskelAnimations"/>
+        <entry field="true" id="17" symbol="_animations"/>
+        <entry field="true" id="19" symbol="_bagCursor"/>
+        <entry field="true" id="12" symbol="_activeAnimation"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="121" symbol="ColorDarkGray"/>
+        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="28" method="true" symbol="_loadAnimations"/>
+        <entry id="127" symbol="fps"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry field="true" id="25" symbol="_isAnimating"/>
+        <entry field="true" id="41" symbol="_targetCycles"/>
+        <entry field="true" id="124" symbol="ColorWhite"/>
+        <entry id="10" method="true" symbol="getDefinitions"/>
+        <entry field="true" id="20" symbol="_completedCycles"/>
+        <entry id="33" method="true" symbol="_pickAnimationIndex"/>
+        <entry field="true" id="81" symbol="DolphinF14"/>
+        <entry field="true" id="80" symbol="DolphinF13"/>
+        <entry field="true" id="79" symbol="DolphinF12"/>
+        <entry field="true" id="78" symbol="DolphinF11"/>
+        <entry field="true" id="77" symbol="DolphinF10"/>
+        <entry field="true" id="76" symbol="DolphinF09"/>
+        <entry field="true" id="75" symbol="DolphinF08"/>
+        <entry field="true" id="74" symbol="DolphinF07"/>
+        <entry field="true" id="73" symbol="DolphinF06"/>
+        <entry field="true" id="72" symbol="DolphinF05"/>
+        <entry field="true" id="71" symbol="DolphinF04"/>
+        <entry field="true" id="70" symbol="DolphinF03"/>
+        <entry field="true" id="69" symbol="DolphinF02"/>
+        <entry field="true" id="68" symbol="DolphinF01"/>
+        <entry id="30" method="true" symbol="_onStartDelayDone"/>
+        <entry field="true" id="119" symbol="ColorBlack"/>
+        <entry id="37" method="true" symbol="_startAnimationNow"/>
+        <entry id="39" method="true" symbol="_stopAnimation"/>
+        <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="36" method="true" symbol="_scheduleAnimationStart"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8" object="true" symbol="baby_garminApp"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="2" module="true" symbol="globals/PiskelAnimations/&lt;statics&gt;"/>
+        <entry id="132" symbol="demo"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8389068" method="true" symbol="draw"/>
+        <entry id="24" method="true" symbol="_getFrameCount"/>
+        <entry field="true" id="82" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="131" symbol="light"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="118" symbol="BackgroundColorTitle"/>
+        <entry field="true" id="94" symbol="PufferfishF12"/>
+        <entry field="true" id="93" symbol="PufferfishF11"/>
+        <entry field="true" id="92" symbol="PufferfishF10"/>
+        <entry field="true" id="91" symbol="PufferfishF09"/>
+        <entry field="true" id="90" symbol="PufferfishF08"/>
+        <entry field="true" id="89" symbol="PufferfishF07"/>
+        <entry field="true" id="88" symbol="PufferfishF06"/>
+        <entry field="true" id="87" symbol="PufferfishF05"/>
+        <entry field="true" id="86" symbol="PufferfishF04"/>
+        <entry field="true" id="85" symbol="PufferfishF03"/>
+        <entry field="true" id="84" symbol="PufferfishF02"/>
+        <entry field="true" id="83" symbol="PufferfishF01"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8390146" module="true" object="true" symbol="Background"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="43" method="true" symbol="triggerFromKey"/>
+        <entry field="true" id="27" symbol="_lastTrigger"/>
+        <entry id="128" symbol="frames"/>
+        <entry field="true" id="105" symbol="Skate1F11"/>
+        <entry field="true" id="104" symbol="Skate1F10"/>
+        <entry field="true" id="103" symbol="Skate1F09"/>
+        <entry field="true" id="102" symbol="Skate1F08"/>
+        <entry field="true" id="101" symbol="Skate1F07"/>
+        <entry field="true" id="8388892" symbol="name"/>
+        <entry field="true" id="100" symbol="Skate1F06"/>
+        <entry field="true" id="99" symbol="Skate1F05"/>
+        <entry field="true" id="98" symbol="Skate1F04"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry field="true" id="97" symbol="Skate1F03"/>
+        <entry field="true" id="96" symbol="Skate1F02"/>
+        <entry field="true" id="95" symbol="Skate1F01"/>
+        <entry field="true" id="38" symbol="_startDelayTimer"/>
+        <entry field="true" id="122" symbol="ColorLightGray"/>
+        <entry field="true" id="23" symbol="_frameMs"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry field="true" id="22" symbol="_frameIndex"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry id="129" symbol="gesture"/>
+        <entry field="true" id="125" symbol="ForegroundColorTitle"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry id="11" module="true" symbol="Layouts"/>
+        <entry id="29" method="true" symbol="_onRefreshDriverDone"/>
+        <entry field="true" id="116" symbol="Skate2F11"/>
+        <entry field="true" id="115" symbol="Skate2F10"/>
+        <entry field="true" id="114" symbol="Skate2F09"/>
+        <entry field="true" id="113" symbol="Skate2F08"/>
+        <entry field="true" id="112" symbol="Skate2F07"/>
+        <entry field="true" id="111" symbol="Skate2F06"/>
+        <entry field="true" id="110" symbol="Skate2F05"/>
+        <entry field="true" id="109" symbol="Skate2F04"/>
+        <entry field="true" id="108" symbol="Skate2F03"/>
+        <entry field="true" id="107" symbol="Skate2F02"/>
+        <entry field="true" id="106" symbol="Skate2F01"/>
+        <entry id="9" object="true" symbol="baby_garminView"/>
+        <entry id="40" method="true" symbol="_syncAnimationToTime"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="26" symbol="_lastAnimationIndex"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268438276" name="dictionary" stackId="1" startPc="268438236"/>
+        <entry arg="true" endPc="268438334" name="dc" stackId="1" startPc="268438278"/>
+        <entry arg="true" endPc="268438416" name="key" stackId="1" startPc="268438401"/>
+        <entry arg="true" endPc="268438416" name="state" stackId="2" startPc="268438401"/>
+        <entry arg="true" endPc="268438717" name="reason" stackId="1" startPc="268438460"/>
+        <entry endPc="268438716" name="animationIndex" stackId="2" startPc="268438464"/>
+        <entry endPc="268438716" name="frames" stackId="3" startPc="268438464"/>
+        <entry endPc="268438954" name="definitions" stackId="1" startPc="268438722"/>
+        <entry endPc="268438954" name="i" stackId="2" startPc="268438765"/>
+        <entry endPc="268438941" name="def" stackId="3" startPc="268438765"/>
+        <entry endPc="268438941" name="resourceFrames" stackId="4" startPc="268438765"/>
+        <entry endPc="268438941" name="loadedFrames" stackId="5" startPc="268438765"/>
+        <entry endPc="268438941" name="cycles" stackId="6" startPc="268438765"/>
+        <entry endPc="268438865" name="j" stackId="7" startPc="268438821"/>
+        <entry arg="true" endPc="268439068" name="key" stackId="1" startPc="268438956"/>
+        <entry arg="true" endPc="268439343" name="reason" stackId="1" startPc="268439069"/>
+        <entry endPc="268439343" name="candidate" stackId="2" startPc="268439073"/>
+        <entry endPc="268439697" name="frames" stackId="1" startPc="268439464"/>
+        <entry endPc="268439697" name="totalFramesToPlay" stackId="2" startPc="268439464"/>
+        <entry endPc="268439697" name="elapsedMs" stackId="3" startPc="268439464"/>
+        <entry endPc="268439697" name="playedFrames" stackId="4" startPc="268439464"/>
+        <entry endPc="268439779" name="i" stackId="1" startPc="268439747"/>
+        <entry endPc="268439902" name="j" stackId="2" startPc="268439816"/>
+        <entry endPc="268439889" name="swapIndex" stackId="3" startPc="268439816"/>
+        <entry endPc="268439889" name="tmp" stackId="4" startPc="268439816"/>
+        <entry arg="true" endPc="268440053" name="reason" stackId="1" startPc="268439932"/>
+        <entry endPc="268440171" name="frames" stackId="1" startPc="268440123"/>
+        <entry arg="true" endPc="268440938" name="dc" stackId="1" startPc="268440172"/>
+        <entry endPc="268440937" name="now" stackId="2" startPc="268440176"/>
+        <entry endPc="268440937" name="info" stackId="3" startPc="268440176"/>
+        <entry endPc="268440937" name="timeString" stackId="4" startPc="268440176"/>
+        <entry endPc="268440539" name="frames" stackId="5" startPc="268440431"/>
+        <entry endPc="268440539" name="frame" stackId="6" startPc="268440431"/>
+        <entry endPc="268440539" name="xCircle" stackId="7" startPc="268440431"/>
+        <entry endPc="268440539" name="yCircle" stackId="8" startPc="268440431"/>
+        <entry endPc="268440934" name="debugLine1" stackId="9" startPc="268440548"/>
+        <entry endPc="268440934" name="debugLine2" stackId="10" startPc="268440548"/>
+        <entry endPc="268440934" name="debugLine3" stackId="11" startPc="268440548"/>
+        <entry endPc="268440934" name="debugLine4" stackId="12" startPc="268440548"/>
+        <entry endPc="268440934" name="fh" stackId="13" startPc="268440548"/>
+        <entry endPc="268440934" name="y4" stackId="14" startPc="268440548"/>
+        <entry endPc="268440934" name="y3" stackId="15" startPc="268440548"/>
+        <entry endPc="268440934" name="y2" stackId="16" startPc="268440548"/>
+        <entry endPc="268440934" name="y1" stackId="17" startPc="268440548"/>
+        <entry arg="true" endPc="268441237" name="dc" stackId="1" startPc="268441018"/>
+        <entry endPc="268441237" name="rez_cmp_local_custom_drawable_11939594661139614796" stackId="2" startPc="268441030"/>
+        <entry endPc="268441237" name="rez_cmp_local_text_TimeLabel" stackId="3" startPc="268441030"/>
+    </localVars>
+    <deviceInfo deviceVersion="8fc30743a4191ec19bcafa28e3ffcc2b5a958a17" partNumber="006-B3889-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F09"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F08"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F07"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F06"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F05"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F04"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF07"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F03"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF06"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F02"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF09"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF08"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlue"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF02"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF03"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF12"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF04"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BackgroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF11"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF05"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF14"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF13"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF06"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF07"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlack"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF08"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF09"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF09"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F09"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF08"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F07"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F08"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF05"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF12"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F05"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF04"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF11"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F06"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF07"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F03"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF06"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F04"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F02"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ForegroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF03"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DogF02"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F11"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorLightGray"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate2F10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF05"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="MilitaryFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF04"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF03"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF02"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="Skate1F11"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF09"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF08"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF07"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PufferfishF06"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorWhite"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF13"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF14"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF01"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF03"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorRed"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF02"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF10"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF05"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF11"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="CatF04"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="DolphinF12"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorDarkGray"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="71" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/PiskelAnimations" offset="158" parentId="globals" symbolId="PiskelAnimations" type="class"/>
+        <dataEntry label="globals/PiskelAnimations/&lt;statics&gt;" offset="205" parentId="PiskelAnimations" symbolId="&lt;statics&gt;" type="module"/>
+        <dataEntry label="globals/Background" offset="244" parentId="globals" symbolId="Background" type="class"/>
+        <dataEntry label="globals/Rez" offset="299" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/baby_garminView" offset="354" parentId="globals" symbolId="baby_garminView" type="class"/>
+        <dataEntry label="globals/baby_garminApp" offset="689" parentId="globals" symbolId="baby_garminApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="752" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1367" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1406" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="PiskelAnimations">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="globals/PiskelAnimations">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435485" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435504" name="&lt;init&gt;" parent="Background" startPc="268435486">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435528" name="&lt;init&gt;" parent="Rez" startPc="268435505">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435575" name="&lt;init&gt;" parent="baby_garminView" startPc="268435529">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435594" name="&lt;init&gt;" parent="baby_garminApp" startPc="268435576">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438231" name="getDefinitions" parent="PiskelAnimations" startPc="268435595">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="initialize" parent="PiskelAnimations">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438277" name="initialize" parent="Background" startPc="268438232">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438334" name="draw" parent="Background" startPc="268438278">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438400" name="_onRefreshDriverDone" parent="baby_garminView" startPc="268438335">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438416" name="onKey" parent="baby_garminView" startPc="268438401">
+            <param id="key"/>
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438424" name="_triggerModeLabel" parent="baby_garminView" startPc="268438417">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438444" name="onExitSleep" parent="baby_garminView" startPc="268438425">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438459" name="onShow" parent="baby_garminView" startPc="268438445">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438717" name="_startAnimationNow" parent="baby_garminView" startPc="268438460">
+            <param id="reason"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438955" name="_loadAnimations" parent="baby_garminView" startPc="268438718">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439068" name="triggerFromKey" parent="baby_garminView" startPc="268438956">
+            <param id="key"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439343" name="_pickAnimationIndex" parent="baby_garminView" startPc="268439069">
+            <param id="reason"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439430" name="_ensureRefreshDriver" parent="baby_garminView" startPc="268439344">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439459" name="_stopAnimation" parent="baby_garminView" startPc="268439431">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439698" name="_syncAnimationToTime" parent="baby_garminView" startPc="268439460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439916" name="_refillAnimationBag" parent="baby_garminView" startPc="268439699">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439931" name="onEnterSleep" parent="baby_garminView" startPc="268439917">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440053" name="_scheduleAnimationStart" parent="baby_garminView" startPc="268439932">
+            <param id="reason"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440085" name="_onStartDelayDone" parent="baby_garminView" startPc="268440054">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440118" name="initialize" parent="baby_garminView" startPc="268440086">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440171" name="_getFrameCount" parent="baby_garminView" startPc="268440119">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440938" name="onUpdate" parent="baby_garminView" startPc="268440172">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440957" name="onSettingsChanged" parent="baby_garminApp" startPc="268440939">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440996" name="getInitialView" parent="baby_garminApp" startPc="268440958">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441017" name="initialize" parent="baby_garminApp" startPc="268440997">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441237" name="WatchFace" parent="Layouts" startPc="268441018">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

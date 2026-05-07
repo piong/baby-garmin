@@ -1,0 +1,1682 @@
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Math,3,14,18]; ]
+import Toybox.Math;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [System,4,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Timer,5,14,19]; ]
+import Toybox.Timer;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; ]
+import Toybox.Time;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [WatchUi,7,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 9; @symbol_classdef = [baby_garminView,9,6,21]; @symbol_extends<0> = [WatchUi,9,30,37]; @symbol_extends<1> = [WatchFace,9,38,47]; ]
+class baby_garminView extends WatchUi.WatchFace {
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 9; ]
+    <init> {
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 10 8 ]
+        %tmp.1 = newa 0;
+        putv self :_animations %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 11 8 ]
+        %tmp.2 = newa 0;
+        putv self :_animationBag %tmp.2;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 33 10 ]
+        symbol [ Graphics %tmp.3 33 23 31 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.4 33 32 41 ];
+        %tmp.4 = getv %tmp.3 :FONT_TINY;
+        putv self :DEBUG_FONT %tmp.4;
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 9; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 10; @position = 8; @symbol_vardef = [_animations,10,8,19]; ]
+    var _animations;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 11; @position = 8; @symbol_vardef = [_animationBag,11,8,21]; ]
+    var _animationBag;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 12; @position = 8; @symbol_vardef = [_bagCursor,12,8,18]; ]
+    var _bagCursor = 0;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 13; @position = 8; @symbol_vardef = [_activeAnimation,13,8,24]; ]
+    var _activeAnimation = null;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 14; @position = 8; @symbol_vardef = [_frameIndex,14,8,19]; ]
+    var _frameIndex = 0;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 15; @position = 8; @symbol_vardef = [_frameMs,15,8,16]; ]
+    var _frameMs = 120;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 16; @position = 8; @symbol_vardef = [_lastAnimationIndex,16,8,27]; ]
+    var _lastAnimationIndex = -1;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 17; @position = 8; @symbol_vardef = [_isAnimating,17,8,20]; ]
+    var _isAnimating = false;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 18; @position = 8; @symbol_vardef = [_completedCycles,18,8,24]; ]
+    var _completedCycles = 0;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 19; @position = 8; @symbol_vardef = [_targetCycles,19,8,21]; ]
+    var _targetCycles = 1;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 20; @position = 8; @symbol_vardef = [_activeAnimationName,20,8,28]; ]
+    var _activeAnimationName = "";
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 21; @position = 8; @symbol_vardef = [_lastTrigger,21,8,20]; ]
+    var _lastTrigger = "";
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 22; @position = 8; @symbol_vardef = [_autoLoop,22,8,17]; ]
+    var _autoLoop = false;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 23; @position = 8; @symbol_vardef = [_animStartMs,23,8,20]; ]
+    var _animStartMs = 0;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 24; @position = 8; @symbol_vardef = [_animDriver,24,8,19]; ]
+    var _animDriver = 0.0;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 25; @position = 8; @symbol_vardef = [_refreshDriverActive,25,8,28]; ]
+    var _refreshDriverActive = false;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 26; @position = 8; @symbol_vardef = [_startDelayTimer,26,8,24]; ]
+    var _startDelayTimer = null;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 27; @position = 8; @symbol_vardef = [_pendingTrigger,27,8,23]; @symbol_symbolConst = [trigger,27,27,34]; ]
+    var _pendingTrigger = :trigger;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 28; @position = 10; @symbol_constdef = [ANIMATION_FPS,28,10,23]; ]
+    const ANIMATION_FPS = 7;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 29; @position = 10; @symbol_constdef = [START_DELAY_MS,29,10,24]; ]
+    const START_DELAY_MS = 30;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 30; @position = 10; @symbol_constdef = [ANIM_CX_OFFSET,30,10,24]; ]
+    const ANIM_CX_OFFSET = 27;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 31; @position = 10; @symbol_constdef = [ANIM_CY,31,10,17]; ]
+    const ANIM_CY = 27;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 32; @position = 10; @symbol_constdef = [SHOW_DEBUG,32,10,20]; ]
+    const SHOW_DEBUG = true;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 33; @position = 10; @symbol_constdef = [DEBUG_FONT,33,10,20]; ]
+    const DEBUG_FONT;
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 35; @symbol_functiondef = [initialize,35,13,23]; ]
+    function initialize() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_35_26_38_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 36 8 ]
+        symbol [ WatchFace %tmp.2 36 8 17 ];
+        %tmp.2 = getv ? :WatchFace;
+        symbol [ initialize %tmp.3 36 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 37 8 ]
+        %tmp.4 = self;
+        symbol [ _loadAnimations %tmp.5 37 8 23 ];
+        %tmp.5 = getv function %tmp.4 :_loadAnimations;
+        invoke %tmp.4 %tmp.5();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_35_26_38_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 42; @symbol_functiondef = [onUpdate,42,13,21]; @symbol_param<0> = [dc,42,22,24]; @symbol_param<0>_type<0> = [Dc,42,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 43 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 43 8 10 ];
+        symbol [ setColor %tmp.2 43 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 43 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 43 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 43 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.6 43 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_WHITE;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 44 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 44 8 10 ];
+        symbol [ clear %tmp.8 44 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 46 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_stop" ]
+        %now.1 = local;
+        symbol [ now %now.1 46 12 15 ];
+        symbol [ Time %tmp.9 46 18 22 ];
+        %tmp.9 = getm $.Toybox.Time;
+        symbol [ now %tmp.10 46 23 26 ];
+        %tmp.10 = getv function %tmp.9 :now;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        lputv %now.1 %tmp.11;
+        symbol [ now %now.1 46 12 15 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 47 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_stop" ]
+        %info.2 = local;
+        symbol [ info %info.2 47 12 16 ];
+        symbol [ Time %tmp.12 47 19 23 ];
+        %tmp.12 = getm $.Toybox.Time;
+        symbol [ Gregorian %tmp.13 47 24 33 ];
+        %tmp.13 = getv %tmp.12 :Gregorian;
+        symbol [ info %tmp.14 47 34 38 ];
+        %tmp.14 = getv function %tmp.13 :info;
+        %tmp.15 = lgetv %now.1;
+        symbol [ now %tmp.15 47 39 42 ];
+        symbol [ Time %tmp.16 47 44 48 ];
+        %tmp.16 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.17 47 49 61 ];
+        %tmp.17 = getv %tmp.16 :FORMAT_SHORT;
+        %tmp.18 = invoke %tmp.13 %tmp.14(%tmp.15, %tmp.17);
+        lputv %info.2 %tmp.18;
+        symbol [ info %info.2 47 12 16 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 48 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_stop" ]
+        %timeString.3 = local;
+        symbol [ timeString %timeString.3 48 12 22 ];
+        symbol [ Lang %tmp.19 48 25 29 ];
+        %tmp.19 = getm $.Toybox.Lang;
+        symbol [ format %tmp.20 48 30 36 ];
+        %tmp.20 = getv function %tmp.19 :format;
+        %tmp.21 = "$1$:$2$";
+        %tmp.22 = newa 2;
+        %tmp.23 = lgetv %info.2;
+        symbol [ info %tmp.23 48 49 53 ];
+        symbol [ hour %tmp.24 48 54 58 ];
+        %tmp.24 = getv %tmp.23 :hour;
+        symbol [ format %tmp.25 48 59 65 ];
+        %tmp.25 = getv function %tmp.24 :format;
+        %tmp.26 = "%02d";
+        %tmp.27 = invoke %tmp.24 %tmp.25(%tmp.26);
+        %tmp.28 = dup %tmp.22;
+        %tmp.29 = aputv %tmp.28 0 %tmp.27;
+        %tmp.30 = lgetv %info.2;
+        symbol [ info %tmp.30 48 75 79 ];
+        symbol [ min %tmp.31 48 80 83 ];
+        %tmp.31 = getv %tmp.30 :min;
+        symbol [ format %tmp.32 48 84 90 ];
+        %tmp.32 = getv function %tmp.31 :format;
+        %tmp.33 = "%02d";
+        %tmp.34 = invoke %tmp.31 %tmp.32(%tmp.33);
+        %tmp.35 = dup %tmp.29;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = invoke %tmp.19 %tmp.20(%tmp.21, %tmp.36);
+        lputv %timeString.3 %tmp.37;
+        symbol [ timeString %timeString.3 48 12 22 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 49 8 ]
+        %tmp.38 = lgetv %dc;
+        symbol [ dc %tmp.38 49 8 10 ];
+        symbol [ setColor %tmp.39 49 11 19 ];
+        %tmp.39 = getv function %tmp.38 :setColor;
+        symbol [ Graphics %tmp.40 49 20 28 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.41 49 29 40 ];
+        %tmp.41 = getv %tmp.40 :COLOR_BLACK;
+        symbol [ Graphics %tmp.42 49 42 50 ];
+        %tmp.42 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.43 49 51 62 ];
+        %tmp.43 = getv %tmp.42 :COLOR_WHITE;
+        invoke %tmp.38 %tmp.39(%tmp.41, %tmp.43);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 50 8 ]
+        %tmp.44 = lgetv %dc;
+        symbol [ dc %tmp.44 50 8 10 ];
+        symbol [ drawText %tmp.45 50 11 19 ];
+        %tmp.45 = getv function %tmp.44 :drawText;
+        %tmp.46 = 4;
+        %tmp.47 = 4;
+        symbol [ Graphics %tmp.48 50 26 34 ];
+        %tmp.48 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.49 50 35 45 ];
+        %tmp.49 = getv %tmp.48 :FONT_XTINY;
+        %tmp.50 = lgetv %timeString.3;
+        symbol [ timeString %tmp.50 50 47 57 ];
+        symbol [ Graphics %tmp.51 50 59 67 ];
+        %tmp.51 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.52 50 68 85 ];
+        %tmp.52 = getv %tmp.51 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.44 %tmp.45(%tmp.46, %tmp.47, %tmp.49, %tmp.50, %tmp.52);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 52 8 ]
+        %tmp.53 = self;
+        symbol [ _syncAnimationToTime %tmp.54 52 8 28 ];
+        %tmp.54 = getv function %tmp.53 :_syncAnimationToTime;
+        invoke %tmp.53 %tmp.54();
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 54 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_12_54_48_begin:
+        symbol [ _isAnimating %tmp.56 54 12 24 ];
+        %tmp.56 = getv ? :_isAnimating;
+        bf %tmp.56 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_28_54_48_true:
+        symbol [ _activeAnimation %tmp.58 54 28 44 ];
+        %tmp.58 = getv ? :_activeAnimation;
+        %tmp.59 = null;
+        %tmp.60 = ne %tmp.58 %tmp.59;
+        push %tmp.60;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_28_54_48_end:
+        %tmp.61 = phi [%tmp.56 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_12_54_48_begin] [%tmp.60 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_28_54_48_true] [%tmp.61 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_28_54_48_end];
+        bf %tmp.61 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 55 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_stop" ]
+        %frames.4 = local;
+        symbol [ frames %frames.4 55 16 22 ];
+        symbol [ _activeAnimation %tmp.63 55 26 42 ];
+        %tmp.63 = getv ? :_activeAnimation;
+        %tmp.64 = as %tmp.63 { (!Null) };
+        %tmp.65 = as %tmp.64 Dictionary;
+        symbol [ Dictionary %tmp.65 55 46 56 ];
+        %tmp.67 = const :frames;
+        symbol [ frames %tmp.67 55 59 65 const ];
+        %tmp.68 = agetv %tmp.65 %tmp.67;
+        %tmp.69 = as %tmp.68 Array;
+        symbol [ Array %tmp.69 55 70 75 ];
+        lputv %frames.4 %tmp.69;
+        symbol [ frames %frames.4 55 16 22 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 56 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_stop" ]
+        %frame.5 = local;
+        symbol [ frame %frame.5 56 16 21 ];
+        %tmp.70 = lgetv %frames.4;
+        symbol [ frames %tmp.70 56 24 30 ];
+        symbol [ _frameIndex %tmp.72 56 31 42 ];
+        %tmp.72 = getv ? :_frameIndex;
+        %tmp.73 = agetv %tmp.70 %tmp.72;
+        lputv %frame.5 %tmp.73;
+        symbol [ frame %frame.5 56 16 21 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 57 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_stop" ]
+        %xCircle.6 = local;
+        symbol [ xCircle %xCircle.6 57 16 23 ];
+        %tmp.74 = lgetv %dc;
+        symbol [ dc %tmp.74 57 26 28 ];
+        symbol [ getWidth %tmp.75 57 29 37 ];
+        %tmp.75 = getv function %tmp.74 :getWidth;
+        %tmp.76 = invoke %tmp.74 %tmp.75();
+        symbol [ ANIM_CX_OFFSET %tmp.78 57 42 56 ];
+        %tmp.78 = getv ? :ANIM_CX_OFFSET;
+        %tmp.79 = sub %tmp.76 %tmp.78;
+        %tmp.80 = lgetv %frame.5;
+        symbol [ frame %tmp.80 57 60 65 ];
+        symbol [ getWidth %tmp.81 57 66 74 ];
+        %tmp.81 = getv function %tmp.80 :getWidth;
+        %tmp.82 = invoke %tmp.80 %tmp.81();
+        %tmp.83 = 2;
+        %tmp.84 = div %tmp.82 %tmp.83;
+        %tmp.85 = sub %tmp.79 %tmp.84;
+        lputv %xCircle.6 %tmp.85;
+        symbol [ xCircle %xCircle.6 57 16 23 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 58 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_stop" ]
+        %yCircle.7 = local;
+        symbol [ yCircle %yCircle.7 58 16 23 ];
+        symbol [ ANIM_CY %tmp.87 58 26 33 ];
+        %tmp.87 = getv ? :ANIM_CY;
+        %tmp.88 = lgetv %frame.5;
+        symbol [ frame %tmp.88 58 37 42 ];
+        symbol [ getHeight %tmp.89 58 43 52 ];
+        %tmp.89 = getv function %tmp.88 :getHeight;
+        %tmp.90 = invoke %tmp.88 %tmp.89();
+        %tmp.91 = 2;
+        %tmp.92 = div %tmp.90 %tmp.91;
+        %tmp.93 = sub %tmp.87 %tmp.92;
+        lputv %yCircle.7 %tmp.93;
+        symbol [ yCircle %yCircle.7 58 16 23 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 59 12 ]
+        %tmp.94 = lgetv %dc;
+        symbol [ dc %tmp.94 59 12 14 ];
+        symbol [ drawBitmap %tmp.95 59 15 25 ];
+        %tmp.95 = getv function %tmp.94 :drawBitmap;
+        %tmp.96 = lgetv %xCircle.6;
+        symbol [ xCircle %tmp.96 59 26 33 ];
+        %tmp.97 = lgetv %yCircle.7;
+        symbol [ yCircle %tmp.97 59 35 42 ];
+        %tmp.98 = lgetv %frame.5;
+        symbol [ frame %tmp.98 59 44 49 ];
+        invoke %tmp.94 %tmp.95(%tmp.96, %tmp.97, %tmp.98);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_54_60_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_54_8_60_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 62 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_8_76_8_if_stmt:
+        symbol [ SHOW_DEBUG %tmp.100 62 12 22 ];
+        %tmp.100 = getv ? :SHOW_DEBUG;
+        bf %tmp.100 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_8_76_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_8_76_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 63 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %debugLine1.8 = local;
+        symbol [ debugLine1 %debugLine1.8 63 16 26 ];
+        %tmp.101 = "ANIM ";
+        symbol [ _activeAnimationName %tmp.103 63 39 59 ];
+        %tmp.103 = getv ? :_activeAnimationName;
+        %tmp.104 = add %tmp.101 %tmp.103;
+        %tmp.105 = " ";
+        %tmp.106 = add %tmp.104 %tmp.105;
+        symbol [ _frameIndex %tmp.108 63 69 80 ];
+        %tmp.108 = getv ? :_frameIndex;
+        %tmp.109 = 1;
+        %tmp.110 = add %tmp.108 %tmp.109;
+        %tmp.111 = add %tmp.106 %tmp.110;
+        %tmp.112 = "/";
+        %tmp.113 = add %tmp.111 %tmp.112;
+        %tmp.114 = self;
+        symbol [ _getFrameCount %tmp.115 63 94 108 ];
+        %tmp.115 = getv function %tmp.114 :_getFrameCount;
+        %tmp.116 = invoke %tmp.114 %tmp.115();
+        %tmp.117 = add %tmp.113 %tmp.116;
+        lputv %debugLine1.8 %tmp.117;
+        symbol [ debugLine1 %debugLine1.8 63 16 26 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 64 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %debugLine2.9 = local;
+        symbol [ debugLine2 %debugLine2.9 64 16 26 ];
+        %tmp.118 = "CYCLE ";
+        symbol [ _completedCycles %tmp.120 64 40 56 ];
+        %tmp.120 = getv ? :_completedCycles;
+        %tmp.121 = add %tmp.118 %tmp.120;
+        %tmp.122 = "/";
+        %tmp.123 = add %tmp.121 %tmp.122;
+        symbol [ _targetCycles %tmp.125 64 65 78 ];
+        %tmp.125 = getv ? :_targetCycles;
+        %tmp.126 = add %tmp.123 %tmp.125;
+        %tmp.127 = " ";
+        %tmp.128 = add %tmp.126 %tmp.127;
+        symbol [ _lastTrigger %tmp.130 64 87 99 ];
+        %tmp.130 = getv ? :_lastTrigger;
+        %tmp.131 = add %tmp.128 %tmp.130;
+        lputv %debugLine2.9 %tmp.131;
+        symbol [ debugLine2 %debugLine2.9 64 16 26 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 65 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %debugLine3.10 = local;
+        symbol [ debugLine3 %debugLine3.10 65 16 26 ];
+        %tmp.132 = "TRIGGER ";
+        symbol [ _lastTrigger %tmp.134 65 42 54 ];
+        %tmp.134 = getv ? :_lastTrigger;
+        %tmp.135 = add %tmp.132 %tmp.134;
+        lputv %debugLine3.10 %tmp.135;
+        symbol [ debugLine3 %debugLine3.10 65 16 26 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 66 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %debugLine4.11 = local;
+        symbol [ debugLine4 %debugLine4.11 66 16 26 ];
+        %tmp.136 = "MODE ";
+        %tmp.137 = self;
+        symbol [ _triggerModeLabel %tmp.138 66 39 56 ];
+        %tmp.138 = getv function %tmp.137 :_triggerModeLabel;
+        %tmp.139 = invoke %tmp.137 %tmp.138();
+        %tmp.140 = add %tmp.136 %tmp.139;
+        lputv %debugLine4.11 %tmp.140;
+        symbol [ debugLine4 %debugLine4.11 66 16 26 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 67 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %fh.12 = local;
+        symbol [ fh %fh.12 67 16 18 ];
+        %tmp.141 = lgetv %dc;
+        symbol [ dc %tmp.141 67 21 23 ];
+        symbol [ getFontHeight %tmp.142 67 24 37 ];
+        %tmp.142 = getv function %tmp.141 :getFontHeight;
+        symbol [ DEBUG_FONT %tmp.144 67 38 48 ];
+        %tmp.144 = getv ? :DEBUG_FONT;
+        %tmp.145 = invoke %tmp.141 %tmp.142(%tmp.144);
+        lputv %fh.12 %tmp.145;
+        symbol [ fh %fh.12 67 16 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 68 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %y4.13 = local;
+        symbol [ y4 %y4.13 68 16 18 ];
+        %tmp.146 = lgetv %dc;
+        symbol [ dc %tmp.146 68 21 23 ];
+        symbol [ getHeight %tmp.147 68 24 33 ];
+        %tmp.147 = getv function %tmp.146 :getHeight;
+        %tmp.148 = invoke %tmp.146 %tmp.147();
+        %tmp.149 = lgetv %fh.12;
+        symbol [ fh %tmp.149 68 38 40 ];
+        %tmp.150 = sub %tmp.148 %tmp.149;
+        %tmp.151 = 2;
+        %tmp.152 = sub %tmp.150 %tmp.151;
+        lputv %y4.13 %tmp.152;
+        symbol [ y4 %y4.13 68 16 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 69 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %y3.14 = local;
+        symbol [ y3 %y3.14 69 16 18 ];
+        %tmp.153 = lgetv %y4.13;
+        symbol [ y4 %tmp.153 69 21 23 ];
+        %tmp.154 = lgetv %fh.12;
+        symbol [ fh %tmp.154 69 26 28 ];
+        %tmp.155 = sub %tmp.153 %tmp.154;
+        %tmp.156 = 2;
+        %tmp.157 = sub %tmp.155 %tmp.156;
+        lputv %y3.14 %tmp.157;
+        symbol [ y3 %y3.14 69 16 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 70 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %y2.15 = local;
+        symbol [ y2 %y2.15 70 16 18 ];
+        %tmp.158 = lgetv %y3.14;
+        symbol [ y3 %tmp.158 70 21 23 ];
+        %tmp.159 = lgetv %fh.12;
+        symbol [ fh %tmp.159 70 26 28 ];
+        %tmp.160 = sub %tmp.158 %tmp.159;
+        %tmp.161 = 2;
+        %tmp.162 = sub %tmp.160 %tmp.161;
+        lputv %y2.15 %tmp.162;
+        symbol [ y2 %y2.15 70 16 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 71 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop" ]
+        %y1.16 = local;
+        symbol [ y1 %y1.16 71 16 18 ];
+        %tmp.163 = lgetv %y2.15;
+        symbol [ y2 %tmp.163 71 21 23 ];
+        %tmp.164 = lgetv %fh.12;
+        symbol [ fh %tmp.164 71 26 28 ];
+        %tmp.165 = sub %tmp.163 %tmp.164;
+        %tmp.166 = 2;
+        %tmp.167 = sub %tmp.165 %tmp.166;
+        lputv %y1.16 %tmp.167;
+        symbol [ y1 %y1.16 71 16 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 72 12 ]
+        %tmp.168 = lgetv %dc;
+        symbol [ dc %tmp.168 72 12 14 ];
+        symbol [ drawText %tmp.169 72 15 23 ];
+        %tmp.169 = getv function %tmp.168 :drawText;
+        %tmp.170 = lgetv %dc;
+        symbol [ dc %tmp.170 72 24 26 ];
+        symbol [ getWidth %tmp.171 72 27 35 ];
+        %tmp.171 = getv function %tmp.170 :getWidth;
+        %tmp.172 = invoke %tmp.170 %tmp.171();
+        %tmp.173 = 2;
+        %tmp.174 = div %tmp.172 %tmp.173;
+        %tmp.175 = lgetv %y1.16;
+        symbol [ y1 %tmp.175 72 43 45 ];
+        symbol [ DEBUG_FONT %tmp.177 72 47 57 ];
+        %tmp.177 = getv ? :DEBUG_FONT;
+        %tmp.178 = lgetv %debugLine1.8;
+        symbol [ debugLine1 %tmp.178 72 59 69 ];
+        symbol [ Graphics %tmp.179 72 71 79 ];
+        %tmp.179 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.180 72 80 99 ];
+        %tmp.180 = getv %tmp.179 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.168 %tmp.169(%tmp.174, %tmp.175, %tmp.177, %tmp.178, %tmp.180);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 73 12 ]
+        %tmp.181 = lgetv %dc;
+        symbol [ dc %tmp.181 73 12 14 ];
+        symbol [ drawText %tmp.182 73 15 23 ];
+        %tmp.182 = getv function %tmp.181 :drawText;
+        %tmp.183 = lgetv %dc;
+        symbol [ dc %tmp.183 73 24 26 ];
+        symbol [ getWidth %tmp.184 73 27 35 ];
+        %tmp.184 = getv function %tmp.183 :getWidth;
+        %tmp.185 = invoke %tmp.183 %tmp.184();
+        %tmp.186 = 2;
+        %tmp.187 = div %tmp.185 %tmp.186;
+        %tmp.188 = lgetv %y2.15;
+        symbol [ y2 %tmp.188 73 43 45 ];
+        symbol [ DEBUG_FONT %tmp.190 73 47 57 ];
+        %tmp.190 = getv ? :DEBUG_FONT;
+        %tmp.191 = lgetv %debugLine2.9;
+        symbol [ debugLine2 %tmp.191 73 59 69 ];
+        symbol [ Graphics %tmp.192 73 71 79 ];
+        %tmp.192 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.193 73 80 99 ];
+        %tmp.193 = getv %tmp.192 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.181 %tmp.182(%tmp.187, %tmp.188, %tmp.190, %tmp.191, %tmp.193);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 74 12 ]
+        %tmp.194 = lgetv %dc;
+        symbol [ dc %tmp.194 74 12 14 ];
+        symbol [ drawText %tmp.195 74 15 23 ];
+        %tmp.195 = getv function %tmp.194 :drawText;
+        %tmp.196 = lgetv %dc;
+        symbol [ dc %tmp.196 74 24 26 ];
+        symbol [ getWidth %tmp.197 74 27 35 ];
+        %tmp.197 = getv function %tmp.196 :getWidth;
+        %tmp.198 = invoke %tmp.196 %tmp.197();
+        %tmp.199 = 2;
+        %tmp.200 = div %tmp.198 %tmp.199;
+        %tmp.201 = lgetv %y3.14;
+        symbol [ y3 %tmp.201 74 43 45 ];
+        symbol [ DEBUG_FONT %tmp.203 74 47 57 ];
+        %tmp.203 = getv ? :DEBUG_FONT;
+        %tmp.204 = lgetv %debugLine3.10;
+        symbol [ debugLine3 %tmp.204 74 59 69 ];
+        symbol [ Graphics %tmp.205 74 71 79 ];
+        %tmp.205 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.206 74 80 99 ];
+        %tmp.206 = getv %tmp.205 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.194 %tmp.195(%tmp.200, %tmp.201, %tmp.203, %tmp.204, %tmp.206);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 75 12 ]
+        %tmp.207 = lgetv %dc;
+        symbol [ dc %tmp.207 75 12 14 ];
+        symbol [ drawText %tmp.208 75 15 23 ];
+        %tmp.208 = getv function %tmp.207 :drawText;
+        %tmp.209 = lgetv %dc;
+        symbol [ dc %tmp.209 75 24 26 ];
+        symbol [ getWidth %tmp.210 75 27 35 ];
+        %tmp.210 = getv function %tmp.209 :getWidth;
+        %tmp.211 = invoke %tmp.209 %tmp.210();
+        %tmp.212 = 2;
+        %tmp.213 = div %tmp.211 %tmp.212;
+        %tmp.214 = lgetv %y4.13;
+        symbol [ y4 %tmp.214 75 43 45 ];
+        symbol [ DEBUG_FONT %tmp.216 75 47 57 ];
+        %tmp.216 = getv ? :DEBUG_FONT;
+        %tmp.217 = lgetv %debugLine4.11;
+        symbol [ debugLine4 %tmp.217 75 59 69 ];
+        symbol [ Graphics %tmp.218 75 71 79 ];
+        %tmp.218 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.219 75 80 99 ];
+        %tmp.219 = getv %tmp.218 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.207 %tmp.208(%tmp.213, %tmp.214, %tmp.216, %tmp.217, %tmp.219);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_24_76_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_8_76_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_62_8_76_8_if_end:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_42_40_78_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 80; @symbol_functiondef = [triggerFromKey,80,13,27]; @symbol_param<0> = [key,80,28,31]; @symbol_param<0>_type<0> = [Number,80,35,41]; @symbol_return<0> = [Boolean,80,46,53]; ]
+    function triggerFromKey(key as Number) as Boolean {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_80_54_93_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 81 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_87_27_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_86_27_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_85_27_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_84_27_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_83_27_begin:
+        %tmp.1 = lgetv %key;
+        symbol [ key %tmp.1 82 12 15 ];
+        symbol [ WatchUi %tmp.2 82 19 26 ];
+        %tmp.2 = getm $.Toybox.WatchUi;
+        symbol [ KEY_LIGHT %tmp.3 82 27 36 ];
+        %tmp.3 = getv %tmp.2 :KEY_LIGHT;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bt %tmp.4 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_83_12_83_27_false:
+        %tmp.5 = lgetv %key;
+        symbol [ key %tmp.5 83 12 15 ];
+        symbol [ WatchUi %tmp.6 83 19 26 ];
+        %tmp.6 = getm $.Toybox.WatchUi;
+        symbol [ KEY_START %tmp.7 83 27 36 ];
+        %tmp.7 = getv %tmp.6 :KEY_START;
+        %tmp.8 = eq %tmp.5 %tmp.7;
+        push %tmp.8;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_83_12_83_27_end:
+        %tmp.9 = phi [%tmp.4 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_83_27_begin] [%tmp.8 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_83_12_83_27_false] [%tmp.9 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_83_12_83_27_end];
+        bt %tmp.9 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_84_12_84_27_false:
+        %tmp.10 = lgetv %key;
+        symbol [ key %tmp.10 84 12 15 ];
+        symbol [ WatchUi %tmp.11 84 19 26 ];
+        %tmp.11 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ENTER %tmp.12 84 27 36 ];
+        %tmp.12 = getv %tmp.11 :KEY_ENTER;
+        %tmp.13 = eq %tmp.10 %tmp.12;
+        push %tmp.13;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_84_12_84_27_end:
+        %tmp.14 = phi [%tmp.9 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_84_27_begin] [%tmp.13 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_84_12_84_27_false] [%tmp.14 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_84_12_84_27_end];
+        bt %tmp.14 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_85_12_85_27_false:
+        %tmp.15 = lgetv %key;
+        symbol [ key %tmp.15 85 12 15 ];
+        symbol [ WatchUi %tmp.16 85 19 26 ];
+        %tmp.16 = getm $.Toybox.WatchUi;
+        symbol [ KEY_DOWN %tmp.17 85 27 35 ];
+        %tmp.17 = getv %tmp.16 :KEY_DOWN;
+        %tmp.18 = eq %tmp.15 %tmp.17;
+        push %tmp.18;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_85_12_85_27_end:
+        %tmp.19 = phi [%tmp.14 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_85_27_begin] [%tmp.18 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_85_12_85_27_false] [%tmp.19 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_85_12_85_27_end];
+        bt %tmp.19 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_86_12_86_27_false:
+        %tmp.20 = lgetv %key;
+        symbol [ key %tmp.20 86 12 15 ];
+        symbol [ WatchUi %tmp.21 86 19 26 ];
+        %tmp.21 = getm $.Toybox.WatchUi;
+        symbol [ KEY_UP %tmp.22 86 27 33 ];
+        %tmp.22 = getv %tmp.21 :KEY_UP;
+        %tmp.23 = eq %tmp.20 %tmp.22;
+        push %tmp.23;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_86_12_86_27_end:
+        %tmp.24 = phi [%tmp.19 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_86_27_begin] [%tmp.23 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_86_12_86_27_false] [%tmp.24 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_86_12_86_27_end];
+        bt %tmp.24 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_87_12_87_27_false:
+        %tmp.25 = lgetv %key;
+        symbol [ key %tmp.25 87 12 15 ];
+        symbol [ WatchUi %tmp.26 87 19 26 ];
+        %tmp.26 = getm $.Toybox.WatchUi;
+        symbol [ KEY_MENU %tmp.27 87 27 35 ];
+        %tmp.27 = getv %tmp.26 :KEY_MENU;
+        %tmp.28 = eq %tmp.25 %tmp.27;
+        push %tmp.28;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_87_12_87_27_end:
+        %tmp.29 = phi [%tmp.24 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_82_12_87_27_begin] [%tmp.28 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_87_12_87_27_false] [%tmp.29 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_87_12_87_27_end];
+        bf %tmp.29 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_88_10_91_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 89 12 ]
+        %tmp.30 = self;
+        symbol [ _scheduleAnimationStart %tmp.31 89 12 35 ];
+        %tmp.31 = getv function %tmp.30 :_scheduleAnimationStart;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_begin:
+        %tmp.32 = lgetv %key;
+        symbol [ key %tmp.32 89 36 39 ];
+        symbol [ WatchUi %tmp.33 89 43 50 ];
+        %tmp.33 = getm $.Toybox.WatchUi;
+        symbol [ KEY_LIGHT %tmp.34 89 51 60 ];
+        %tmp.34 = getv %tmp.33 :KEY_LIGHT;
+        %tmp.35 = eq %tmp.32 %tmp.34;
+        bf %tmp.35 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_else_false;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_true:
+        %tmp.37 = const :light;
+        symbol [ light %tmp.37 89 64 69 const ];
+        push %tmp.37;
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_else_false:
+        %tmp.39 = const :trigger;
+        symbol [ trigger %tmp.39 89 73 80 const ];
+        push %tmp.39;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_end:
+        %tmp.40 = phi [%tmp.35 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_begin] [%tmp.37 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_true] [%tmp.39 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_else_false] [%tmp.40 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_89_36_89_73_end];
+        invoke %tmp.30 %tmp.31(%tmp.40);
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 90 12 ]
+        %tmp.41 = true;
+        ret %tmp.41;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_88_10_91_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_81_8_91_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 92 8 ]
+        %tmp.42 = false;
+        ret %tmp.42;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_80_54_93_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 95; @symbol_functiondef = [onKey,95,13,18]; @symbol_param<0> = [key,95,19,22]; @symbol_param<0>_type<0> = [Number,95,26,32]; @symbol_param<1> = [state,95,34,39]; @symbol_param<1>_type<0> = [Number,95,43,49]; @symbol_return<0> = [Boolean,95,54,61]; ]
+    function onKey(key as Number, state as Number) as Boolean {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_95_62_97_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 96 8 ]
+        %tmp.1 = self;
+        symbol [ triggerFromKey %tmp.2 96 15 29 ];
+        %tmp.2 = getv function %tmp.1 :triggerFromKey;
+        %tmp.3 = lgetv %key;
+        symbol [ key %tmp.3 96 30 33 ];
+        %tmp.4 = invoke %tmp.1 %tmp.2(%tmp.3);
+        ret %tmp.4;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_95_62_97_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 101; @symbol_functiondef = [onExitSleep,101,13,24]; ]
+    function onExitSleep() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_101_35_103_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 102 8 ]
+        %tmp.1 = self;
+        symbol [ _scheduleAnimationStart %tmp.2 102 8 31 ];
+        %tmp.2 = getv function %tmp.1 :_scheduleAnimationStart;
+        %tmp.4 = const :gesture;
+        symbol [ gesture %tmp.4 102 33 40 const ];
+        invoke %tmp.1 %tmp.2(%tmp.4);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_101_35_103_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 105; @symbol_functiondef = [onEnterSleep,105,13,25]; ]
+    function onEnterSleep() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_105_36_107_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 106 8 ]
+        %tmp.1 = self;
+        symbol [ _stopAnimation %tmp.2 106 8 22 ];
+        %tmp.2 = getv function %tmp.1 :_stopAnimation;
+        invoke %tmp.1 %tmp.2();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_105_36_107_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 109; @symbol_functiondef = [onShow,109,13,19]; ]
+    function onShow() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_109_30_111_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 110 8 ]
+        %tmp.1 = self;
+        symbol [ _ensureRefreshDriver %tmp.2 110 8 28 ];
+        %tmp.2 = getv function %tmp.1 :_ensureRefreshDriver;
+        invoke %tmp.1 %tmp.2();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_109_30_111_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 113; @symbol_functiondef = [_scheduleAnimationStart,113,13,36]; @symbol_param<0> = [reason,113,37,43]; @symbol_param<0>_type<0> = [Symbol,113,47,53]; ]
+    function _scheduleAnimationStart(reason as Symbol) as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_113_63_120_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 114 8 ]
+        %tmp.1 = lgetv %reason;
+        symbol [ reason %tmp.1 114 26 32 ];
+        symbol [ _pendingTrigger ? 114 8 23 ];
+        putv self :_pendingTrigger %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 115 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_8_117_8_if_stmt:
+        symbol [ _startDelayTimer %tmp.3 115 12 28 ];
+        %tmp.3 = getv ? :_startDelayTimer;
+        %tmp.4 = null;
+        %tmp.5 = ne %tmp.3 %tmp.4;
+        bf %tmp.5 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_8_117_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_8_117_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_38_117_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 116 12 ]
+        symbol [ _startDelayTimer %tmp.7 116 13 29 ];
+        %tmp.7 = getv ? :_startDelayTimer;
+        %tmp.8 = as %tmp.7 { (!Null) };
+        %tmp.9 = as %tmp.8 Timer.Timer;
+        symbol [ Timer %tmp.9 116 33 38 ];
+        symbol [ Timer %tmp.9 116 39 44 ];
+        symbol [ stop %tmp.10 116 46 50 ];
+        %tmp.10 = getv function %tmp.9 :stop;
+        invoke %tmp.9 %tmp.10();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_38_117_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_8_117_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_115_8_117_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 118 8 ]
+        symbol [ Timer %tmp.13 118 31 36 ];
+        %tmp.13 = getm $.Toybox.Timer;
+        symbol [ Timer %tmp.14 118 37 42 ];
+        %tmp.14 = getv function ? %tmp.13 :Timer;
+        %tmp.11 = newc %tmp.14 ();
+        symbol [ _startDelayTimer ? 118 8 24 ];
+        putv self :_startDelayTimer %tmp.11;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 119 8 ]
+        symbol [ _startDelayTimer %tmp.16 119 9 25 ];
+        %tmp.16 = getv ? :_startDelayTimer;
+        %tmp.17 = as %tmp.16 Timer.Timer;
+        symbol [ Timer %tmp.17 119 29 34 ];
+        symbol [ Timer %tmp.17 119 35 40 ];
+        symbol [ start %tmp.18 119 42 47 ];
+        %tmp.18 = getv function %tmp.17 :start;
+        %tmp.19 = self;
+        symbol [ method %tmp.20 119 48 54 ];
+        %tmp.20 = getv function %tmp.19 :method;
+        %tmp.22 = const :_onStartDelayDone;
+        symbol [ _onStartDelayDone %tmp.22 119 56 73 const ];
+        %tmp.23 = invoke %tmp.19 %tmp.20(%tmp.22);
+        symbol [ START_DELAY_MS %tmp.25 119 76 90 ];
+        %tmp.25 = getv ? :START_DELAY_MS;
+        %tmp.26 = false;
+        invoke %tmp.17 %tmp.18(%tmp.23, %tmp.25, %tmp.26);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_113_63_120_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 122; @symbol_functiondef = [_onStartDelayDone,122,13,30]; ]
+    function _onStartDelayDone() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_122_41_125_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 123 8 ]
+        %tmp.1 = null;
+        symbol [ _startDelayTimer ? 123 8 24 ];
+        putv self :_startDelayTimer %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 124 8 ]
+        %tmp.2 = self;
+        symbol [ _startAnimationNow %tmp.3 124 8 26 ];
+        %tmp.3 = getv function %tmp.2 :_startAnimationNow;
+        symbol [ _pendingTrigger %tmp.5 124 27 42 ];
+        %tmp.5 = getv ? :_pendingTrigger;
+        invoke %tmp.2 %tmp.3(%tmp.5);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_122_41_125_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 127; @symbol_functiondef = [_startAnimationNow,127,13,31]; @symbol_param<0> = [reason,127,32,38]; @symbol_param<0>_type<0> = [Symbol,127,42,48]; ]
+    function _startAnimationNow(reason as Symbol) as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 128 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_8_130_8_if_stmt:
+        symbol [ _animations %tmp.2 128 12 23 ];
+        %tmp.2 = getv ? :_animations;
+        symbol [ size %tmp.3 128 24 28 ];
+        %tmp.3 = getv function %tmp.2 :size;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.5 = 0;
+        %tmp.6 = eq %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_8_130_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_8_130_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_37_130_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 129 12 ]
+        ret ?;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_37_130_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_8_130_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_128_8_130_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 132 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_stop" ]
+        %animationIndex.1 = local;
+        symbol [ animationIndex %animationIndex.1 132 12 26 ];
+        %tmp.7 = self;
+        symbol [ _pickAnimationIndex %tmp.8 132 29 48 ];
+        %tmp.8 = getv function %tmp.7 :_pickAnimationIndex;
+        %tmp.9 = lgetv %reason;
+        symbol [ reason %tmp.9 132 49 55 ];
+        %tmp.10 = invoke %tmp.7 %tmp.8(%tmp.9);
+        lputv %animationIndex.1 %tmp.10;
+        symbol [ animationIndex %animationIndex.1 132 12 26 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 133 8 ]
+        symbol [ _animations %tmp.12 133 27 38 ];
+        %tmp.12 = getv ? :_animations;
+        %tmp.13 = lgetv %animationIndex.1;
+        symbol [ animationIndex %tmp.13 133 39 53 ];
+        %tmp.14 = agetv %tmp.12 %tmp.13;
+        symbol [ _activeAnimation ? 133 8 24 ];
+        putv self :_activeAnimation %tmp.14;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 134 8 ]
+        %tmp.15 = lgetv %animationIndex.1;
+        symbol [ animationIndex %tmp.15 134 30 44 ];
+        symbol [ _lastAnimationIndex ? 134 8 27 ];
+        putv self :_lastAnimationIndex %tmp.15;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 135 8 ]
+        symbol [ _activeAnimation %tmp.17 135 33 49 ];
+        %tmp.17 = getv ? :_activeAnimation;
+        %tmp.18 = as %tmp.17 Dictionary;
+        symbol [ Dictionary %tmp.18 135 53 63 ];
+        %tmp.20 = const :name;
+        symbol [ name %tmp.20 135 66 70 const ];
+        %tmp.21 = agetv %tmp.18 %tmp.20;
+        %tmp.22 = as %tmp.21 String;
+        symbol [ String %tmp.22 135 75 81 ];
+        symbol [ _activeAnimationName ? 135 8 28 ];
+        putv self :_activeAnimationName %tmp.22;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 136 8 ]
+        %tmp.23 = lgetv %reason;
+        symbol [ reason %tmp.23 136 23 29 ];
+        symbol [ toString %tmp.24 136 30 38 ];
+        %tmp.24 = getv function %tmp.23 :toString;
+        %tmp.25 = invoke %tmp.23 %tmp.24();
+        symbol [ _lastTrigger ? 136 8 20 ];
+        putv self :_lastTrigger %tmp.25;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 138 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_stop" ]
+        %frames.2 = local;
+        symbol [ frames %frames.2 138 12 18 ];
+        symbol [ _activeAnimation %tmp.27 138 22 38 ];
+        %tmp.27 = getv ? :_activeAnimation;
+        %tmp.28 = as %tmp.27 Dictionary;
+        symbol [ Dictionary %tmp.28 138 42 52 ];
+        %tmp.30 = const :frames;
+        symbol [ frames %tmp.30 138 55 61 const ];
+        %tmp.31 = agetv %tmp.28 %tmp.30;
+        %tmp.32 = as %tmp.31 Array;
+        symbol [ Array %tmp.32 138 66 71 ];
+        lputv %frames.2 %tmp.32;
+        symbol [ frames %frames.2 138 12 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 139 8 ]
+        %tmp.33 = 1000;
+        symbol [ ANIMATION_FPS %tmp.35 139 27 40 ];
+        %tmp.35 = getv ? :ANIMATION_FPS;
+        %tmp.36 = div %tmp.33 %tmp.35;
+        %tmp.37 = 2;
+        %tmp.38 = mul %tmp.36 %tmp.37;
+        symbol [ _frameMs ? 139 8 16 ];
+        putv self :_frameMs %tmp.38;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 140 8 ]
+        symbol [ _activeAnimation %tmp.40 140 26 42 ];
+        %tmp.40 = getv ? :_activeAnimation;
+        %tmp.41 = as %tmp.40 Dictionary;
+        symbol [ Dictionary %tmp.41 140 46 56 ];
+        %tmp.43 = const :cycles;
+        symbol [ cycles %tmp.43 140 59 65 const ];
+        %tmp.44 = agetv %tmp.41 %tmp.43;
+        %tmp.45 = as %tmp.44 Number;
+        symbol [ Number %tmp.45 140 70 76 ];
+        symbol [ _targetCycles ? 140 8 21 ];
+        putv self :_targetCycles %tmp.45;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 141 8 ]
+        %tmp.46 = 0;
+        symbol [ _frameIndex ? 141 8 19 ];
+        putv self :_frameIndex %tmp.46;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 142 8 ]
+        %tmp.47 = 0;
+        symbol [ _completedCycles ? 142 8 24 ];
+        putv self :_completedCycles %tmp.47;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 143 8 ]
+        %tmp.48 = true;
+        symbol [ _isAnimating ? 143 8 20 ];
+        putv self :_isAnimating %tmp.48;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 144 8 ]
+        symbol [ System %tmp.49 144 23 29 ];
+        %tmp.49 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.50 144 30 38 ];
+        %tmp.50 = getv function %tmp.49 :getTimer;
+        %tmp.51 = invoke %tmp.49 %tmp.50();
+        symbol [ _animStartMs ? 144 8 20 ];
+        putv self :_animStartMs %tmp.51;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 147 8 ]
+        %tmp.52 = self;
+        symbol [ _ensureRefreshDriver %tmp.53 147 8 28 ];
+        %tmp.53 = getv function %tmp.52 :_ensureRefreshDriver;
+        invoke %tmp.52 %tmp.53();
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 148 8 ]
+        symbol [ WatchUi %tmp.54 148 8 15 ];
+        %tmp.54 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.55 148 16 29 ];
+        %tmp.55 = getv function %tmp.54 :requestUpdate;
+        invoke %tmp.54 %tmp.55();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_127_58_149_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 151; @symbol_functiondef = [_stopAnimation,151,13,27]; ]
+    function _stopAnimation() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_151_38_154_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 152 8 ]
+        %tmp.1 = false;
+        symbol [ _isAnimating ? 152 8 20 ];
+        putv self :_isAnimating %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 153 8 ]
+        symbol [ WatchUi %tmp.2 153 8 15 ];
+        %tmp.2 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.3 153 16 29 ];
+        %tmp.3 = getv function %tmp.2 :requestUpdate;
+        invoke %tmp.2 %tmp.3();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_151_38_154_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 156; @symbol_functiondef = [_ensureRefreshDriver,156,13,33]; ]
+    function _ensureRefreshDriver() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_156_44_170_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 157 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_8_159_8_if_stmt:
+        symbol [ _refreshDriverActive %tmp.2 157 12 32 ];
+        %tmp.2 = getv ? :_refreshDriverActive;
+        bf %tmp.2 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_8_159_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_8_159_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_34_159_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 158 12 ]
+        ret ?;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_34_159_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_8_159_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_157_8_159_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 160 8 ]
+        %tmp.3 = true;
+        symbol [ _refreshDriverActive ? 160 8 28 ];
+        putv self :_refreshDriverActive %tmp.3;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 161 8 ]
+        symbol [ WatchUi %tmp.4 161 8 15 ];
+        %tmp.4 = getm $.Toybox.WatchUi;
+        symbol [ animate %tmp.5 161 16 23 ];
+        %tmp.5 = getv function %tmp.4 :animate;
+        %tmp.6 = self;
+        symbol [ self %tmp.6 162 12 16 ];
+        %tmp.8 = const :_animDriver;
+        symbol [ _animDriver %tmp.8 163 13 24 const ];
+        symbol [ WatchUi %tmp.9 164 12 19 ];
+        %tmp.9 = getm $.Toybox.WatchUi;
+        symbol [ ANIM_TYPE_LINEAR %tmp.10 164 20 36 ];
+        %tmp.10 = getv %tmp.9 :ANIM_TYPE_LINEAR;
+        %tmp.11 = 0.0;
+        %tmp.12 = 1.0;
+        %tmp.13 = 2.0;
+        %tmp.14 = self;
+        symbol [ method %tmp.15 168 12 18 ];
+        %tmp.15 = getv function %tmp.14 :method;
+        %tmp.17 = const :_onRefreshDriverDone;
+        symbol [ _onRefreshDriverDone %tmp.17 168 20 40 const ];
+        %tmp.18 = invoke %tmp.14 %tmp.15(%tmp.17);
+        invoke %tmp.4 %tmp.5(%tmp.6, %tmp.8, %tmp.10, %tmp.11, %tmp.12, %tmp.13, %tmp.18);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_156_44_170_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 172; @symbol_functiondef = [_onRefreshDriverDone,172,13,33]; ]
+    function _onRefreshDriverDone() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_172_44_178_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 173 8 ]
+        %tmp.1 = false;
+        symbol [ _refreshDriverActive ? 173 8 28 ];
+        putv self :_refreshDriverActive %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 174 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_12_174_28_begin:
+        symbol [ _isAnimating %tmp.3 174 12 24 ];
+        %tmp.3 = getv ? :_isAnimating;
+        bt %tmp.3 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_28_174_28_false:
+        symbol [ _autoLoop %tmp.5 174 28 37 ];
+        %tmp.5 = getv ? :_autoLoop;
+        push %tmp.5;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_28_174_28_end:
+        %tmp.6 = phi [%tmp.3 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_12_174_28_begin] [%tmp.5 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_28_174_28_false] [%tmp.6 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_28_174_28_end];
+        bf %tmp.6 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_39_177_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 175 12 ]
+        %tmp.7 = self;
+        symbol [ _ensureRefreshDriver %tmp.8 175 12 32 ];
+        %tmp.8 = getv function %tmp.7 :_ensureRefreshDriver;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 176 12 ]
+        symbol [ WatchUi %tmp.9 176 12 19 ];
+        %tmp.9 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.10 176 20 33 ];
+        %tmp.10 = getv function %tmp.9 :requestUpdate;
+        invoke %tmp.9 %tmp.10();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_39_177_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_174_8_177_8_if_end:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_172_44_178_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 180; @symbol_functiondef = [_syncAnimationToTime,180,13,33]; ]
+    function _syncAnimationToTime() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 181 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_12_181_49_begin:
+        symbol [ _isAnimating %tmp.2 181 13 25 ];
+        %tmp.2 = getv ? :_isAnimating;
+        %tmp.3 = not %tmp.2;
+        bt %tmp.3 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_29_181_49_false:
+        symbol [ _activeAnimation %tmp.5 181 29 45 ];
+        %tmp.5 = getv ? :_activeAnimation;
+        %tmp.6 = null;
+        %tmp.7 = eq %tmp.5 %tmp.6;
+        push %tmp.7;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_29_181_49_end:
+        %tmp.8 = phi [%tmp.3 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_12_181_49_begin] [%tmp.7 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_29_181_49_false] [%tmp.8 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_29_181_49_end];
+        bf %tmp.8 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_55_183_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 182 12 ]
+        ret ?;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_55_183_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_181_8_183_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 185 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_stop" ]
+        %frames.1 = local;
+        symbol [ frames %frames.1 185 12 18 ];
+        symbol [ _activeAnimation %tmp.10 185 22 38 ];
+        %tmp.10 = getv ? :_activeAnimation;
+        %tmp.11 = as %tmp.10 Dictionary;
+        symbol [ Dictionary %tmp.11 185 42 52 ];
+        %tmp.13 = const :frames;
+        symbol [ frames %tmp.13 185 55 61 const ];
+        %tmp.14 = agetv %tmp.11 %tmp.13;
+        %tmp.15 = as %tmp.14 Array;
+        symbol [ Array %tmp.15 185 66 71 ];
+        lputv %frames.1 %tmp.15;
+        symbol [ frames %frames.1 185 12 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 186 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_stop" ]
+        %totalFramesToPlay.2 = local;
+        symbol [ totalFramesToPlay %totalFramesToPlay.2 186 12 29 ];
+        %tmp.16 = lgetv %frames.1;
+        symbol [ frames %tmp.16 186 32 38 ];
+        symbol [ size %tmp.17 186 39 43 ];
+        %tmp.17 = getv function %tmp.16 :size;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        symbol [ _targetCycles %tmp.20 186 48 61 ];
+        %tmp.20 = getv ? :_targetCycles;
+        %tmp.21 = mul %tmp.18 %tmp.20;
+        lputv %totalFramesToPlay.2 %tmp.21;
+        symbol [ totalFramesToPlay %totalFramesToPlay.2 186 12 29 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 187 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_stop" ]
+        %elapsedMs.3 = local;
+        symbol [ elapsedMs %elapsedMs.3 187 12 21 ];
+        symbol [ System %tmp.22 187 24 30 ];
+        %tmp.22 = getm $.Toybox.System;
+        symbol [ getTimer %tmp.23 187 31 39 ];
+        %tmp.23 = getv function %tmp.22 :getTimer;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        symbol [ _animStartMs %tmp.26 187 44 56 ];
+        %tmp.26 = getv ? :_animStartMs;
+        %tmp.27 = sub %tmp.24 %tmp.26;
+        lputv %elapsedMs.3 %tmp.27;
+        symbol [ elapsedMs %elapsedMs.3 187 12 21 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 188 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_stop" ]
+        %playedFrames.4 = local;
+        symbol [ playedFrames %playedFrames.4 188 12 24 ];
+        symbol [ Math %tmp.28 188 27 31 ];
+        %tmp.28 = getm $.Toybox.Math;
+        symbol [ floor %tmp.29 188 32 37 ];
+        %tmp.29 = getv function %tmp.28 :floor;
+        %tmp.30 = lgetv %elapsedMs.3;
+        symbol [ elapsedMs %tmp.30 188 38 47 ];
+        symbol [ _frameMs %tmp.32 188 50 58 ];
+        %tmp.32 = getv ? :_frameMs;
+        %tmp.33 = div %tmp.30 %tmp.32;
+        %tmp.34 = invoke %tmp.28 %tmp.29(%tmp.33);
+        lputv %playedFrames.4 %tmp.34;
+        symbol [ playedFrames %playedFrames.4 188 12 24 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 190 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_8_197_8_if_stmt:
+        %tmp.35 = lgetv %playedFrames.4;
+        symbol [ playedFrames %tmp.35 190 12 24 ];
+        %tmp.36 = lgetv %totalFramesToPlay.2;
+        symbol [ totalFramesToPlay %tmp.36 190 28 45 ];
+        %tmp.37 = gte %tmp.35 %tmp.36;
+        bf %tmp.37 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_8_197_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_8_197_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_47_197_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 191 12 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_stmt:
+        symbol [ _autoLoop %tmp.39 191 16 25 ];
+        %tmp.39 = getv ? :_autoLoop;
+        bf %tmp.39 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_else_false;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_27_193_12_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 192 16 ]
+        %tmp.40 = self;
+        symbol [ _startAnimationNow %tmp.41 192 16 34 ];
+        %tmp.41 = getv function %tmp.40 :_startAnimationNow;
+        %tmp.43 = const :demo;
+        symbol [ demo %tmp.43 192 36 40 const ];
+        invoke %tmp.40 %tmp.41(%tmp.43);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_27_193_12_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_else_false:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_193_19_195_12_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 194 16 ]
+        %tmp.44 = self;
+        symbol [ _stopAnimation %tmp.45 194 16 30 ];
+        %tmp.45 = getv function %tmp.44 :_stopAnimation;
+        invoke %tmp.44 %tmp.45();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_193_19_195_12_stop:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_191_12_195_12_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 196 12 ]
+        ret ?;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_47_197_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_8_197_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_190_8_197_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 199 8 ]
+        %tmp.46 = lgetv %playedFrames.4;
+        symbol [ playedFrames %tmp.46 199 22 34 ];
+        %tmp.47 = lgetv %frames.1;
+        symbol [ frames %tmp.47 199 37 43 ];
+        symbol [ size %tmp.48 199 44 48 ];
+        %tmp.48 = getv function %tmp.47 :size;
+        %tmp.49 = invoke %tmp.47 %tmp.48();
+        %tmp.50 = mod %tmp.46 %tmp.49;
+        symbol [ _frameIndex ? 199 8 19 ];
+        putv self :_frameIndex %tmp.50;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 200 8 ]
+        symbol [ Math %tmp.51 200 27 31 ];
+        %tmp.51 = getm $.Toybox.Math;
+        symbol [ floor %tmp.52 200 32 37 ];
+        %tmp.52 = getv function %tmp.51 :floor;
+        %tmp.53 = lgetv %playedFrames.4;
+        symbol [ playedFrames %tmp.53 200 38 50 ];
+        %tmp.54 = lgetv %frames.1;
+        symbol [ frames %tmp.54 200 53 59 ];
+        symbol [ size %tmp.55 200 60 64 ];
+        %tmp.55 = getv function %tmp.54 :size;
+        %tmp.56 = invoke %tmp.54 %tmp.55();
+        %tmp.57 = div %tmp.53 %tmp.56;
+        %tmp.58 = invoke %tmp.51 %tmp.52(%tmp.57);
+        symbol [ _completedCycles ? 200 8 24 ];
+        putv self :_completedCycles %tmp.58;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_180_44_201_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 203; @symbol_functiondef = [_getFrameCount,203,13,27]; @symbol_return<0> = [Number,203,33,39]; ]
+    function _getFrameCount() as Number {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_203_40_209_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 204 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_8_206_8_if_stmt:
+        symbol [ _activeAnimation %tmp.2 204 12 28 ];
+        %tmp.2 = getv ? :_activeAnimation;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bf %tmp.4 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_8_206_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_8_206_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_38_206_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 205 12 ]
+        %tmp.5 = 0;
+        ret %tmp.5;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_38_206_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_8_206_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_204_8_206_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 207 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_203_40_209_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_203_40_209_4_stop" ]
+        %frames.1 = local;
+        symbol [ frames %frames.1 207 12 18 ];
+        symbol [ _activeAnimation %tmp.7 207 22 38 ];
+        %tmp.7 = getv ? :_activeAnimation;
+        %tmp.8 = as %tmp.7 Dictionary;
+        symbol [ Dictionary %tmp.8 207 42 52 ];
+        %tmp.10 = const :frames;
+        symbol [ frames %tmp.10 207 55 61 const ];
+        %tmp.11 = agetv %tmp.8 %tmp.10;
+        %tmp.12 = as %tmp.11 Array;
+        symbol [ Array %tmp.12 207 66 71 ];
+        lputv %frames.1 %tmp.12;
+        symbol [ frames %frames.1 207 12 18 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 208 8 ]
+        %tmp.13 = lgetv %frames.1;
+        symbol [ frames %tmp.13 208 15 21 ];
+        symbol [ size %tmp.14 208 22 26 ];
+        %tmp.14 = getv function %tmp.13 :size;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        ret %tmp.15;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_203_40_209_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 211; @symbol_functiondef = [_triggerModeLabel,211,13,30]; @symbol_return<0> = [String,211,36,42]; ]
+    function _triggerModeLabel() as String {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_211_43_213_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 212 8 ]
+        %tmp.1 = "Gesture";
+        ret %tmp.1;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_211_43_213_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 215; @symbol_functiondef = [_loadAnimations,215,13,28]; ]
+    function _loadAnimations() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_215_39_234_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 216 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_215_39_234_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_215_39_234_4_stop" ]
+        %definitions.1 = local;
+        symbol [ definitions %definitions.1 216 12 23 ];
+        symbol [ PiskelAnimations %tmp.2 216 26 42 ];
+        %tmp.2 = getv ? :PiskelAnimations;
+        symbol [ getDefinitions %tmp.3 216 43 57 ];
+        %tmp.3 = getv function %tmp.2 :getDefinitions;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        lputv %definitions.1 %tmp.4;
+        symbol [ definitions %definitions.1 216 12 23 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 217 8 ]
+        for @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_test @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_incr @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_init:
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_begin" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_end" ]
+        %i.2 = local;
+        symbol [ i %i.2 217 17 18 ];
+        %tmp.5 = 0;
+        lputv %i.2 %tmp.5;
+        symbol [ i %i.2 217 17 18 ];
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_test:
+        %tmp.6 = lgetv %i.2;
+        symbol [ i %tmp.6 217 24 25 ];
+        %tmp.7 = lgetv %definitions.1;
+        symbol [ definitions %tmp.7 217 28 39 ];
+        symbol [ size %tmp.8 217 40 44 ];
+        %tmp.8 = getv function %tmp.7 :size;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        %tmp.10 = lt %tmp.6 %tmp.9;
+        bf %tmp.10 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 218 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_stop" ]
+        %def.3 = local;
+        symbol [ def %def.3 218 16 19 ];
+        %tmp.11 = lgetv %definitions.1;
+        symbol [ definitions %tmp.11 218 22 33 ];
+        %tmp.12 = lgetv %i.2;
+        symbol [ i %tmp.12 218 34 35 ];
+        %tmp.13 = agetv %tmp.11 %tmp.12;
+        %tmp.14 = as %tmp.13 Dictionary;
+        symbol [ Dictionary %tmp.14 218 40 50 ];
+        lputv %def.3 %tmp.14;
+        symbol [ def %def.3 218 16 19 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 219 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_stop" ]
+        %resourceFrames.4 = local;
+        symbol [ resourceFrames %resourceFrames.4 219 16 30 ];
+        %tmp.15 = lgetv %def.3;
+        symbol [ def %tmp.15 219 33 36 ];
+        %tmp.17 = const :frames;
+        symbol [ frames %tmp.17 219 38 44 const ];
+        %tmp.18 = agetv %tmp.15 %tmp.17;
+        %tmp.19 = as %tmp.18 Array;
+        symbol [ Array %tmp.19 219 49 54 ];
+        lputv %resourceFrames.4 %tmp.19;
+        symbol [ resourceFrames %resourceFrames.4 219 16 30 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 220 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_stop" ]
+        %loadedFrames.5 = local;
+        symbol [ loadedFrames %loadedFrames.5 220 16 28 ];
+        %tmp.20 = newa 0;
+        lputv %loadedFrames.5 %tmp.20;
+        symbol [ loadedFrames %loadedFrames.5 220 16 28 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 221 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_stop" ]
+        %cycles.6 = local;
+        symbol [ cycles %cycles.6 221 16 22 ];
+        %tmp.21 = 1;
+        lputv %cycles.6 %tmp.21;
+        symbol [ cycles %cycles.6 221 16 22 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 223 12 ]
+        for @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_test @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_incr @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_init:
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_begin" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_end" ]
+        %j.7 = local;
+        symbol [ j %j.7 223 21 22 ];
+        %tmp.22 = 0;
+        lputv %j.7 %tmp.22;
+        symbol [ j %j.7 223 21 22 ];
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_test:
+        %tmp.23 = lgetv %j.7;
+        symbol [ j %tmp.23 223 28 29 ];
+        %tmp.24 = lgetv %resourceFrames.4;
+        symbol [ resourceFrames %tmp.24 223 32 46 ];
+        symbol [ size %tmp.25 223 47 51 ];
+        %tmp.25 = getv function %tmp.24 :size;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        %tmp.27 = lt %tmp.23 %tmp.26;
+        bf %tmp.27 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_63_225_12_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 224 16 ]
+        %tmp.28 = lgetv %loadedFrames.5;
+        symbol [ loadedFrames %tmp.28 224 16 28 ];
+        symbol [ add %tmp.29 224 29 32 ];
+        %tmp.29 = getv function %tmp.28 :add;
+        symbol [ WatchUi %tmp.30 224 33 40 ];
+        %tmp.30 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.31 224 41 53 ];
+        %tmp.31 = getv function %tmp.30 :loadResource;
+        %tmp.32 = lgetv %resourceFrames.4;
+        symbol [ resourceFrames %tmp.32 224 54 68 ];
+        %tmp.33 = lgetv %j.7;
+        symbol [ j %tmp.33 224 69 70 ];
+        %tmp.34 = agetv %tmp.32 %tmp.33;
+        %tmp.35 = invoke %tmp.30 %tmp.31(%tmp.34);
+        invoke %tmp.28 %tmp.29(%tmp.35);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_63_225_12_stop:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_incr:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 223 ]
+        %tmp.36 = lgetv %j.7;
+        symbol [ j %tmp.36 223 55 56 ];
+        %tmp.37 = 1;
+        %tmp.38 = add %tmp.36 %tmp.37;
+        lputv %j.7 %tmp.38;
+        symbol [ j %j.7 223 55 56 ];
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_test;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_223_12_225_12_for_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 227 12 ]
+        symbol [ _animations %tmp.40 227 12 23 ];
+        %tmp.40 = getv ? :_animations;
+        symbol [ add %tmp.41 227 24 27 ];
+        %tmp.41 = getv function %tmp.40 :add;
+        %tmp.42 = newd 4;
+        %tmp.44 = const :name;
+        symbol [ name %tmp.44 228 17 21 const ];
+        %tmp.45 = lgetv %def.3;
+        symbol [ def %tmp.45 228 25 28 ];
+        %tmp.47 = const :name;
+        symbol [ name %tmp.47 228 30 34 const ];
+        %tmp.48 = agetv %tmp.45 %tmp.47;
+        %tmp.49 = dup %tmp.42;
+        %tmp.50 = aputv %tmp.49 %tmp.44 %tmp.48;
+        %tmp.52 = const :fps;
+        symbol [ fps %tmp.52 229 17 20 const ];
+        %tmp.53 = lgetv %def.3;
+        symbol [ def %tmp.53 229 24 27 ];
+        %tmp.55 = const :fps;
+        symbol [ fps %tmp.55 229 29 32 const ];
+        %tmp.56 = agetv %tmp.53 %tmp.55;
+        %tmp.57 = dup %tmp.50;
+        %tmp.58 = aputv %tmp.57 %tmp.52 %tmp.56;
+        %tmp.60 = const :cycles;
+        symbol [ cycles %tmp.60 230 17 23 const ];
+        %tmp.61 = lgetv %cycles.6;
+        symbol [ cycles %tmp.61 230 27 33 ];
+        %tmp.62 = dup %tmp.58;
+        %tmp.63 = aputv %tmp.62 %tmp.60 %tmp.61;
+        %tmp.65 = const :frames;
+        symbol [ frames %tmp.65 231 17 23 const ];
+        %tmp.66 = lgetv %loadedFrames.5;
+        symbol [ loadedFrames %tmp.66 231 27 39 ];
+        %tmp.67 = dup %tmp.63;
+        %tmp.68 = aputv %tmp.67 %tmp.65 %tmp.66;
+        invoke %tmp.40 %tmp.41(%tmp.68);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_56_233_8_stop:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_incr:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 217 ]
+        %tmp.69 = lgetv %i.2;
+        symbol [ i %tmp.69 217 48 49 ];
+        %tmp.70 = 1;
+        %tmp.71 = add %tmp.69 %tmp.70;
+        lputv %i.2 %tmp.71;
+        symbol [ i %i.2 217 48 49 ];
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_test;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_217_8_233_8_for_end:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_215_39_234_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 236; @symbol_functiondef = [_pickAnimationIndex,236,13,32]; @symbol_param<0> = [reason,236,33,39]; @symbol_param<0>_type<0> = [Symbol,236,43,49]; @symbol_return<0> = [Number,236,54,60]; ]
+    function _pickAnimationIndex(reason as Symbol) as Number {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_236_61_256_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 237 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_8_239_8_if_stmt:
+        symbol [ _animations %tmp.2 237 12 23 ];
+        %tmp.2 = getv ? :_animations;
+        symbol [ size %tmp.3 237 24 28 ];
+        %tmp.3 = getv function %tmp.2 :size;
+        %tmp.4 = invoke %tmp.2 %tmp.3();
+        %tmp.5 = 1;
+        %tmp.6 = lte %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_8_239_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_8_239_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_37_239_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 238 12 ]
+        %tmp.7 = 0;
+        ret %tmp.7;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_37_239_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_8_239_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_237_8_239_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 241 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_12_241_74_begin:
+        symbol [ _animationBag %tmp.9 241 12 25 ];
+        %tmp.9 = getv ? :_animationBag;
+        symbol [ size %tmp.10 241 26 30 ];
+        %tmp.10 = getv function %tmp.9 :size;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = 0;
+        %tmp.13 = eq %tmp.11 %tmp.12;
+        bt %tmp.13 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_41_241_74_false:
+        symbol [ _bagCursor %tmp.15 241 41 51 ];
+        %tmp.15 = getv ? :_bagCursor;
+        symbol [ _animationBag %tmp.17 241 55 68 ];
+        %tmp.17 = getv ? :_animationBag;
+        symbol [ size %tmp.18 241 69 73 ];
+        %tmp.18 = getv function %tmp.17 :size;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = gte %tmp.15 %tmp.19;
+        push %tmp.20;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_41_241_74_end:
+        %tmp.21 = phi [%tmp.13 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_12_241_74_begin] [%tmp.20 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_41_241_74_false] [%tmp.21 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_41_241_74_end];
+        bf %tmp.21 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_77_243_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 242 12 ]
+        %tmp.22 = self;
+        symbol [ _refillAnimationBag %tmp.23 242 12 31 ];
+        %tmp.23 = getv function %tmp.22 :_refillAnimationBag;
+        invoke %tmp.22 %tmp.23();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_77_243_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_241_8_243_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 244 8 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_236_61_256_4_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_236_61_256_4_stop" ]
+        %candidate.1 = local;
+        symbol [ candidate %candidate.1 244 12 21 ];
+        symbol [ _animationBag %tmp.25 244 24 37 ];
+        %tmp.25 = getv ? :_animationBag;
+        symbol [ _bagCursor %tmp.27 244 38 48 ];
+        %tmp.27 = getv ? :_bagCursor;
+        %tmp.28 = agetv %tmp.25 %tmp.27;
+        %tmp.29 = as %tmp.28 Number;
+        symbol [ Number %tmp.29 244 53 59 ];
+        lputv %candidate.1 %tmp.29;
+        symbol [ candidate %candidate.1 244 12 21 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 245 8 ]
+        symbol [ _bagCursor %tmp.30 245 8 18 ];
+        %tmp.30 = getv self :_bagCursor;
+        %tmp.31 = 1;
+        %tmp.32 = add %tmp.30 %tmp.31;
+        symbol [ _bagCursor ? 245 8 18 ];
+        putv self :_bagCursor dup %tmp.32;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 247 8 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_8_253_8_if_stmt:
+        %tmp.33 = lgetv %candidate.1;
+        symbol [ candidate %tmp.33 247 12 21 ];
+        symbol [ _lastAnimationIndex %tmp.35 247 25 44 ];
+        %tmp.35 = getv ? :_lastAnimationIndex;
+        %tmp.36 = eq %tmp.33 %tmp.35;
+        bf %tmp.36 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_8_253_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_8_253_8_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_46_253_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 248 12 ]
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_stmt:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_16_248_78_begin:
+        symbol [ _animationBag %tmp.38 248 16 29 ];
+        %tmp.38 = getv ? :_animationBag;
+        symbol [ size %tmp.39 248 30 34 ];
+        %tmp.39 = getv function %tmp.38 :size;
+        %tmp.40 = invoke %tmp.38 %tmp.39();
+        %tmp.41 = 0;
+        %tmp.42 = eq %tmp.40 %tmp.41;
+        bt %tmp.42 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_true;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_45_248_78_false:
+        symbol [ _bagCursor %tmp.44 248 45 55 ];
+        %tmp.44 = getv ? :_bagCursor;
+        symbol [ _animationBag %tmp.46 248 59 72 ];
+        %tmp.46 = getv ? :_animationBag;
+        symbol [ size %tmp.47 248 73 77 ];
+        %tmp.47 = getv function %tmp.46 :size;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        %tmp.49 = gte %tmp.44 %tmp.48;
+        push %tmp.49;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_45_248_78_end:
+        %tmp.50 = phi [%tmp.42 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_16_248_78_begin] [%tmp.49 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_45_248_78_false] [%tmp.50 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_45_248_78_end];
+        bf %tmp.50 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_true:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_81_250_12_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 249 16 ]
+        %tmp.51 = self;
+        symbol [ _refillAnimationBag %tmp.52 249 16 35 ];
+        %tmp.52 = getv function %tmp.51 :_refillAnimationBag;
+        invoke %tmp.51 %tmp.52();
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_81_250_12_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_248_12_250_12_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 251 12 ]
+        symbol [ _animationBag %tmp.54 251 24 37 ];
+        %tmp.54 = getv ? :_animationBag;
+        symbol [ _bagCursor %tmp.56 251 38 48 ];
+        %tmp.56 = getv ? :_bagCursor;
+        %tmp.57 = agetv %tmp.54 %tmp.56;
+        %tmp.58 = as %tmp.57 Number;
+        symbol [ Number %tmp.58 251 53 59 ];
+        lputv %candidate.1 %tmp.58;
+        symbol [ candidate %candidate.1 251 12 21 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 252 12 ]
+        symbol [ _bagCursor %tmp.59 252 12 22 ];
+        %tmp.59 = getv self :_bagCursor;
+        %tmp.60 = 1;
+        %tmp.61 = add %tmp.59 %tmp.60;
+        symbol [ _bagCursor ? 252 12 22 ];
+        putv self :_bagCursor dup %tmp.61;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_46_253_8_stop:
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_8_253_8_if_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_247_8_253_8_if_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 255 8 ]
+        %tmp.62 = lgetv %candidate.1;
+        symbol [ candidate %tmp.62 255 15 24 ];
+        ret %tmp.62;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_236_61_256_4_stop:
+    }
+    [ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 258; @symbol_functiondef = [_refillAnimationBag,258,13,32]; ]
+    function _refillAnimationBag() as Void {
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_258_43_272_4_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 259 8 ]
+        %tmp.1 = newa 0;
+        symbol [ _animationBag ? 259 8 21 ];
+        putv self :_animationBag %tmp.1;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 260 8 ]
+        for @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_test @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_incr @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_init:
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_begin" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_end" ]
+        %i.1 = local;
+        symbol [ i %i.1 260 17 18 ];
+        %tmp.2 = 0;
+        lputv %i.1 %tmp.2;
+        symbol [ i %i.1 260 17 18 ];
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_test:
+        %tmp.3 = lgetv %i.1;
+        symbol [ i %tmp.3 260 24 25 ];
+        symbol [ _animations %tmp.5 260 28 39 ];
+        %tmp.5 = getv ? :_animations;
+        symbol [ size %tmp.6 260 40 44 ];
+        %tmp.6 = getv function %tmp.5 :size;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = lt %tmp.3 %tmp.7;
+        bf %tmp.8 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_56_262_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 261 12 ]
+        symbol [ _animationBag %tmp.10 261 12 25 ];
+        %tmp.10 = getv ? :_animationBag;
+        symbol [ add %tmp.11 261 26 29 ];
+        %tmp.11 = getv function %tmp.10 :add;
+        %tmp.12 = lgetv %i.1;
+        symbol [ i %tmp.12 261 30 31 ];
+        invoke %tmp.10 %tmp.11(%tmp.12);
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_56_262_8_stop:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_incr:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 260 ]
+        %tmp.13 = lgetv %i.1;
+        symbol [ i %tmp.13 260 48 49 ];
+        %tmp.14 = 1;
+        %tmp.15 = add %tmp.13 %tmp.14;
+        lputv %i.1 %tmp.15;
+        symbol [ i %i.1 260 48 49 ];
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_test;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_260_8_262_8_for_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 265 8 ]
+        for @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_test @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_incr @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_init:
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_begin" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_end" ]
+        %j.2 = local;
+        symbol [ j %j.2 265 17 18 ];
+        symbol [ _animationBag %tmp.17 265 21 34 ];
+        %tmp.17 = getv ? :_animationBag;
+        symbol [ size %tmp.18 265 35 39 ];
+        %tmp.18 = getv function %tmp.17 :size;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = 1;
+        %tmp.21 = sub %tmp.19 %tmp.20;
+        lputv %j.2 %tmp.21;
+        symbol [ j %j.2 265 17 18 ];
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_test:
+        %tmp.22 = lgetv %j.2;
+        symbol [ j %tmp.22 265 47 48 ];
+        %tmp.23 = 0;
+        %tmp.24 = gt %tmp.22 %tmp.23;
+        bf %tmp.24 @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_end;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_begin:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_start:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 266 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_stop" ]
+        %swapIndex.3 = local;
+        symbol [ swapIndex %swapIndex.3 266 16 25 ];
+        symbol [ Math %tmp.25 266 28 32 ];
+        %tmp.25 = getm $.Toybox.Math;
+        symbol [ rand %tmp.26 266 33 37 ];
+        %tmp.26 = getv function %tmp.25 :rand;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        %tmp.28 = lgetv %j.2;
+        symbol [ j %tmp.28 266 43 44 ];
+        %tmp.29 = 1;
+        %tmp.30 = add %tmp.28 %tmp.29;
+        %tmp.31 = mod %tmp.27 %tmp.30;
+        lputv %swapIndex.3 %tmp.31;
+        symbol [ swapIndex %swapIndex.3 266 16 25 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 267 12 ]
+        [ "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_start" "C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_stop" ]
+        %tmp.4 = local;
+        symbol [ tmp %tmp.4 267 16 19 ];
+        symbol [ _animationBag %tmp.33 267 22 35 ];
+        %tmp.33 = getv ? :_animationBag;
+        %tmp.34 = lgetv %j.2;
+        symbol [ j %tmp.34 267 36 37 ];
+        %tmp.35 = agetv %tmp.33 %tmp.34;
+        lputv %tmp.4 %tmp.35;
+        symbol [ tmp %tmp.4 267 16 19 ];
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 268 12 ]
+        symbol [ _animationBag %tmp.36 268 12 25 ];
+        %tmp.36 = getv self :_animationBag;
+        symbol [ _animationBag %tmp.38 268 31 44 ];
+        %tmp.38 = getv ? :_animationBag;
+        %tmp.39 = lgetv %swapIndex.3;
+        symbol [ swapIndex %tmp.39 268 45 54 ];
+        %tmp.40 = agetv %tmp.38 %tmp.39;
+        %tmp.41 = lgetv %j.2;
+        symbol [ j %tmp.41 268 26 27 ];
+        aputv %tmp.36 %tmp.41 %tmp.40;
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 269 12 ]
+        symbol [ _animationBag %tmp.42 269 12 25 ];
+        %tmp.42 = getv self :_animationBag;
+        %tmp.43 = lgetv %tmp.4;
+        symbol [ tmp %tmp.43 269 39 42 ];
+        %tmp.44 = lgetv %swapIndex.3;
+        symbol [ swapIndex %tmp.44 269 26 35 ];
+        aputv %tmp.42 %tmp.44 %tmp.43;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_62_270_8_stop:
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_incr:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 265 ]
+        %tmp.45 = lgetv %j.2;
+        symbol [ j %tmp.45 265 54 55 ];
+        %tmp.46 = 1;
+        %tmp.47 = sub %tmp.45 %tmp.46;
+        lputv %j.2 %tmp.47;
+        symbol [ j %j.2 265 54 55 ];
+        goto @C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_test;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_265_8_270_8_for_end:
+[ "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc" 271 8 ]
+        %tmp.48 = 0;
+        symbol [ _bagCursor ? 271 8 18 ];
+        putv self :_bagCursor %tmp.48;
+C__Users_onegi_Dropbox_Other_Garmin_Watchface_baby_garmin_source_baby_garminView_mc_258_43_272_4_stop:
+    }
+}
+[ @file = "C:\Users\onegi\Dropbox\Other\Garmin Watchface\baby-garmin\source\baby-garminView.mc"; @line = 1; ]
+<init> {
+}

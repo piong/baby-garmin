@@ -1,0 +1,116 @@
+[
+  {
+    "name": "cat",
+    "fps": 4,
+    "frame_count": 14,
+    "frames": [
+      "cat_f01.png",
+      "cat_f02.png",
+      "cat_f03.png",
+      "cat_f04.png",
+      "cat_f05.png",
+      "cat_f06.png",
+      "cat_f07.png",
+      "cat_f08.png",
+      "cat_f09.png",
+      "cat_f10.png",
+      "cat_f11.png",
+      "cat_f12.png",
+      "cat_f13.png",
+      "cat_f14.png"
+    ]
+  },
+  {
+    "name": "dog",
+    "fps": 4,
+    "frame_count": 10,
+    "frames": [
+      "dog_f01.png",
+      "dog_f02.png",
+      "dog_f03.png",
+      "dog_f04.png",
+      "dog_f05.png",
+      "dog_f06.png",
+      "dog_f07.png",
+      "dog_f08.png",
+      "dog_f09.png",
+      "dog_f10.png"
+    ]
+  },
+  {
+    "name": "dolphin",
+    "fps": 7,
+    "frame_count": 14,
+    "frames": [
+      "dolphin_f01.png",
+      "dolphin_f02.png",
+      "dolphin_f03.png",
+      "dolphin_f04.png",
+      "dolphin_f05.png",
+      "dolphin_f06.png",
+      "dolphin_f07.png",
+      "dolphin_f08.png",
+      "dolphin_f09.png",
+      "dolphin_f10.png",
+      "dolphin_f11.png",
+      "dolphin_f12.png",
+      "dolphin_f13.png",
+      "dolphin_f14.png"
+    ]
+  },
+  {
+    "name": "pufferfish",
+    "fps": 7,
+    "frame_count": 12,
+    "frames": [
+      "pufferfish_f01.png",
+      "pufferfish_f02.png",
+      "pufferfish_f03.png",
+      "pufferfish_f04.png",
+      "pufferfish_f05.png",
+      "pufferfish_f06.png",
+      "pufferfish_f07.png",
+      "pufferfish_f08.png",
+      "pufferfish_f09.png",
+      "pufferfish_f10.png",
+      "pufferfish_f11.png",
+      "pufferfish_f12.png"
+    ]
+  },
+  {
+    "name": "skate1",
+    "fps": 2,
+    "frame_count": 11,
+    "frames": [
+      "skate1_f01.png",
+      "skate1_f02.png",
+      "skate1_f03.png",
+      "skate1_f04.png",
+      "skate1_f05.png",
+      "skate1_f06.png",
+      "skate1_f07.png",
+      "skate1_f08.png",
+      "skate1_f09.png",
+      "skate1_f10.png",
+      "skate1_f11.png"
+    ]
+  },
+  {
+    "name": "skate2",
+    "fps": 5,
+    "frame_count": 11,
+    "frames": [
+      "skate2_f01.png",
+      "skate2_f02.png",
+      "skate2_f03.png",
+      "skate2_f04.png",
+      "skate2_f05.png",
+      "skate2_f06.png",
+      "skate2_f07.png",
+      "skate2_f08.png",
+      "skate2_f09.png",
+      "skate2_f10.png",
+      "skate2_f11.png"
+    ]
+  }
+]
